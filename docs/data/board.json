@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T11:55:55Z",
+ "generated": "2026-11-28T20:14:02Z",
  "credits": {
-  "remaining": 39,
-  "used": 461
+  "remaining": 30,
+  "used": 470
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "11-25 09:32 nfl: props for 0 game(s), 0 credits (156/180 this month)",
-  "11-25 18:40 nfl: close pull, 30 games, 0 new flag(s), 63 credits left",
-  "11-25 18:40 nba: close pull, 9 games, 0 new flag(s), 60 credits left",
   "11-25 18:40 nhl: close pull, 14 games, 0 new flag(s), 57 credits left",
   "11-26 14:05 nfl: close pull, 27 games, 0 new flag(s), 54 credits left",
   "11-26 14:05 nfl: props stopped at 0 games to protect credits",
@@ -38,7 +35,10 @@
   "11-26 21:15 nhl: routine pull, 15 games, 0 new flag(s), 48 credits left",
   "11-27 15:00 nfl: routine pull, 26 games, 0 new flag(s), 45 credits left",
   "11-27 15:00 nhl: close pull, 28 games, 0 new flag(s), 42 credits left",
-  "11-27 21:44 nba: routine pull, 15 games, 0 new flag(s), 39 credits left"
+  "11-27 21:44 nba: routine pull, 15 games, 0 new flag(s), 39 credits left",
+  "11-28 15:14 nfl: routine pull, 22 games, 0 new flag(s), 36 credits left",
+  "11-28 15:14 nba: close pull, 9 games, 0 new flag(s), 33 credits left",
+  "11-28 15:14 nhl: close pull, 15 games, 0 new flag(s), 30 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,15 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-11-27T20:00:23Z",
-   "games": 25,
+   "last_pull": "2026-11-28T20:14:01Z",
+   "games": 22,
    "flags": [],
    "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-11-28T02:44:59Z",
-   "games": 4,
+   "last_pull": "2026-11-28T20:14:01Z",
+   "games": 9,
    "flags": [],
    "watch": []
   },
@@ -80,89 +80,54 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-11-27T20:00:23Z",
-   "games": 13,
+   "last_pull": "2026-11-28T20:14:01Z",
+   "games": 15,
    "flags": [],
    "watch": [
     {
-     "market": "h2h",
-     "side": "Calgary Flames",
-     "point": null,
-     "book": "fanduel",
-     "price": 176,
-     "fair_p": 0.369,
-     "fair_odds": 171,
-     "ev": 0.0183,
-     "n_books": 5,
+     "market": "spreads",
+     "side": "Montr\u00e9al Canadiens",
+     "point": 1.5,
+     "book": "draftkings",
+     "price": -230,
+     "fair_p": 0.7049,
+     "fair_odds": -239,
+     "ev": 0.0113,
+     "n_books": 7,
      "sharps": [
+      "lowvig",
       "betonlineag",
-      "lowvig"
+      "pinnacle"
      ],
      "others": [
       [
+       "bovada",
+       -245
+      ],
+      [
+       "betmgm",
+       -250
+      ],
+      [
+       "pinnacle",
+       -250
+      ],
+      [
        "espnbet",
-       170
-      ],
-      [
-       "betrivers",
-       160
-      ],
-      [
-       "draftkings",
-       154
-      ],
-      [
-       "betonlineag",
-       153
+       -260
       ],
       [
        "lowvig",
-       153
-      ]
-     ],
-     "home": "New York Rangers",
-     "away": "Calgary Flames",
-     "commence": "2026-11-29T00:10:00Z"
-    },
-    {
-     "market": "h2h",
-     "side": "Washington Capitals",
-     "point": null,
-     "book": "fanduel",
-     "price": 104,
-     "fair_p": 0.4979,
-     "fair_odds": 101,
-     "ev": 0.0158,
-     "n_books": 5,
-     "sharps": [
-      "betonlineag",
-      "lowvig"
-     ],
-     "others": [
-      [
-       "espnbet",
-       100
-      ],
-      [
-       "betrivers",
-       -107
-      ],
-      [
-       "draftkings",
-       -108
+       -265
       ],
       [
        "betonlineag",
-       -110
-      ],
-      [
-       "lowvig",
-       -110
+       -265
       ]
      ],
-     "home": "St Louis Blues",
-     "away": "Washington Capitals",
-     "commence": "2026-11-29T00:10:00Z"
+     "home": "Vegas Golden Knights",
+     "away": "Montr\u00e9al Canadiens",
+     "commence": "2026-11-28T21:10:00Z"
     }
    ]
   }
