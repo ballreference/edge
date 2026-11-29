@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:14:02Z",
+ "generated": "2026-11-29T01:21:51Z",
  "credits": {
   "remaining": 30,
   "used": 470
@@ -67,7 +67,7 @@
   "nba": {
    "label": "NBA",
    "last_pull": "2026-11-28T20:14:01Z",
-   "games": 9,
+   "games": 5,
    "flags": [],
    "watch": []
   },
@@ -81,55 +81,9 @@
   "nhl": {
    "label": "NHL",
    "last_pull": "2026-11-28T20:14:01Z",
-   "games": 15,
+   "games": 5,
    "flags": [],
-   "watch": [
-    {
-     "market": "spreads",
-     "side": "Montr\u00e9al Canadiens",
-     "point": 1.5,
-     "book": "draftkings",
-     "price": -230,
-     "fair_p": 0.7049,
-     "fair_odds": -239,
-     "ev": 0.0113,
-     "n_books": 7,
-     "sharps": [
-      "lowvig",
-      "betonlineag",
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "bovada",
-       -245
-      ],
-      [
-       "betmgm",
-       -250
-      ],
-      [
-       "pinnacle",
-       -250
-      ],
-      [
-       "espnbet",
-       -260
-      ],
-      [
-       "lowvig",
-       -265
-      ],
-      [
-       "betonlineag",
-       -265
-      ]
-     ],
-     "home": "Vegas Golden Knights",
-     "away": "Montr\u00e9al Canadiens",
-     "commence": "2026-11-28T21:10:00Z"
-    }
-   ]
+   "watch": []
   }
  }
 }
