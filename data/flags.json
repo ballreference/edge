@@ -486,6 +486,78 @@
    "result": "W",
    "units": 0.4184,
    "final": "Toronto Raptors 121 @ Milwaukee Bucks 107"
+  },
+  {
+   "market": "h2h",
+   "side": "Chicago Blackhawks",
+   "point": null,
+   "book": "draftkings",
+   "price": 220,
+   "fair_p": 0.3244,
+   "fair_odds": 208,
+   "ev": 0.0381,
+   "n_books": 2,
+   "sharps": [
+    "lowvig",
+    "betonlineag"
+   ],
+   "others": [
+    [
+     "lowvig",
+     192
+    ],
+    [
+     "betonlineag",
+     192
+    ]
+   ],
+   "id": "cb7bf8f46cd3dc0e96887169dd05f2a4|h2h|Chicago Blackhawks",
+   "sport": "nhl",
+   "event_id": "cb7bf8f46cd3dc0e96887169dd05f2a4",
+   "home": "St Louis Blues",
+   "away": "Chicago Blackhawks",
+   "commence": "2026-12-05T01:10:00Z",
+   "flagged_at": "2026-12-03T16:39:26Z",
+   "last_seen": "2026-12-03T16:39:26Z",
+   "last_ev": 0.0381,
+   "peak_ev": 0.0381,
+   "status": "open"
+  },
+  {
+   "market": "h2h",
+   "side": "Seattle Kraken",
+   "point": null,
+   "book": "draftkings",
+   "price": 160,
+   "fair_p": 0.3959,
+   "fair_odds": 153,
+   "ev": 0.0294,
+   "n_books": 2,
+   "sharps": [
+    "lowvig",
+    "betonlineag"
+   ],
+   "others": [
+    [
+     "lowvig",
+     142
+    ],
+    [
+     "betonlineag",
+     142
+    ]
+   ],
+   "id": "e3f669dd03b3990212177a5202480869|h2h|Seattle Kraken",
+   "sport": "nhl",
+   "event_id": "e3f669dd03b3990212177a5202480869",
+   "home": "Anaheim Ducks",
+   "away": "Seattle Kraken",
+   "commence": "2026-12-05T03:10:00Z",
+   "flagged_at": "2026-12-03T16:39:26Z",
+   "last_seen": "2026-12-03T16:39:26Z",
+   "last_ev": 0.0294,
+   "peak_ev": 0.0294,
+   "status": "open"
   }
  ]
 }

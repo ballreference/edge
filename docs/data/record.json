@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:56:36Z",
+ "generated": "2026-12-03T16:39:26Z",
  "overall": {
   "n": 8,
   "w": 6,
@@ -132,7 +132,84 @@
    "avg_clv": 0.0539
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "cb7bf8f46cd3dc0e96887169dd05f2a4|h2h|Chicago Blackhawks",
+   "sport": "nhl",
+   "home": "St Louis Blues",
+   "away": "Chicago Blackhawks",
+   "commence": "2026-12-05T01:10:00Z",
+   "market": "h2h",
+   "side": "Chicago Blackhawks",
+   "point": null,
+   "book": "draftkings",
+   "price": 220,
+   "fair_p": 0.3244,
+   "fair_odds": 208,
+   "ev": 0.0381,
+   "n_books": 2,
+   "sharps": [
+    "lowvig",
+    "betonlineag"
+   ],
+   "flagged_at": "2026-12-03T16:39:26Z",
+   "last_ev": 0.0381,
+   "status": "open",
+   "result": null,
+   "units": null,
+   "final": null,
+   "close": null,
+   "others": [
+    [
+     "lowvig",
+     192
+    ],
+    [
+     "betonlineag",
+     192
+    ]
+   ],
+   "book_name": "DraftKings"
+  },
+  {
+   "id": "e3f669dd03b3990212177a5202480869|h2h|Seattle Kraken",
+   "sport": "nhl",
+   "home": "Anaheim Ducks",
+   "away": "Seattle Kraken",
+   "commence": "2026-12-05T03:10:00Z",
+   "market": "h2h",
+   "side": "Seattle Kraken",
+   "point": null,
+   "book": "draftkings",
+   "price": 160,
+   "fair_p": 0.3959,
+   "fair_odds": 153,
+   "ev": 0.0294,
+   "n_books": 2,
+   "sharps": [
+    "lowvig",
+    "betonlineag"
+   ],
+   "flagged_at": "2026-12-03T16:39:26Z",
+   "last_ev": 0.0294,
+   "status": "open",
+   "result": null,
+   "units": null,
+   "final": null,
+   "close": null,
+   "others": [
+    [
+     "lowvig",
+     142
+    ],
+    [
+     "betonlineag",
+     142
+    ]
+   ],
+   "book_name": "DraftKings"
+  }
+ ],
  "recent": [
   {
    "id": "1c60a090180de530cfe273a5d6a381e6|h2h|Toronto Raptors",
