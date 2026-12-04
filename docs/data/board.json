@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T09:11:25Z",
+ "generated": "2026-12-04T18:05:29Z",
  "credits": {
-  "remaining": 467,
-  "used": 33
+  "remaining": 454,
+  "used": 46
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,10 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "11-30 18:26 nhl: close pull, 14 games, 0 new flag(s), 9 credits left",
-  "11-30 18:26 nfl: props stopped at 0 games to protect credits",
-  "11-30 18:26 nfl: props for 0 game(s), 0 credits (156/180 this month)",
-  "12-01 11:13 nba: props for 3 game(s), 6 credits (6/180 this month)",
   "12-02 08:56 nfl: routine pull, 29 games, 0 new flag(s), 491 credits left",
   "12-02 08:56 nba: routine pull, 15 games, 0 new flag(s), 488 credits left",
   "12-02 08:56 nhl: routine pull, 3 games, 0 new flag(s), 485 credits left",
@@ -38,7 +34,11 @@
   "12-03 11:39 nba: routine pull, 7 games, 0 new flag(s), 479 credits left",
   "12-03 11:39 nhl: routine pull, 16 games, 2 new flag(s), 476 credits left",
   "12-03 11:39 nfl: props for 1 game(s), 3 credits (9/180 this month)",
-  "12-03 11:39 nba: props for 3 game(s), 6 credits (15/180 this month)"
+  "12-03 11:39 nba: props for 3 game(s), 6 credits (15/180 this month)",
+  "12-04 13:05 nfl: routine pull, 27 games, 0 new flag(s), 464 credits left",
+  "12-04 13:05 nba: routine pull, 4 games, 0 new flag(s), 461 credits left",
+  "12-04 13:05 nhl: routine pull, 16 games, 0 new flag(s), 458 credits left",
+  "12-04 13:05 nba: props for 2 game(s), 4 credits (19/180 this month)"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,14 +59,14 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-03T16:39:26Z",
-   "games": 28,
+   "last_pull": "2026-12-04T18:05:27Z",
+   "games": 27,
    "flags": [],
    "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-03T16:39:26Z",
+   "last_pull": "2026-12-04T18:05:28Z",
    "games": 4,
    "flags": [],
    "watch": []
@@ -80,78 +80,9 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-03T16:39:26Z",
-   "games": 4,
-   "flags": [
-    {
-     "market": "h2h",
-     "side": "Chicago Blackhawks",
-     "point": null,
-     "book": "draftkings",
-     "price": 220,
-     "fair_p": 0.3244,
-     "fair_odds": 208,
-     "ev": 0.0381,
-     "n_books": 2,
-     "sharps": [
-      "lowvig",
-      "betonlineag"
-     ],
-     "others": [
-      [
-       "lowvig",
-       192
-      ],
-      [
-       "betonlineag",
-       192
-      ]
-     ],
-     "home": "St Louis Blues",
-     "away": "Chicago Blackhawks",
-     "commence": "2026-12-05T01:10:00Z",
-     "logged": {
-      "price": 220,
-      "book": "draftkings",
-      "point": null,
-      "at": "2026-12-03T16:39:26Z"
-     }
-    },
-    {
-     "market": "h2h",
-     "side": "Seattle Kraken",
-     "point": null,
-     "book": "draftkings",
-     "price": 160,
-     "fair_p": 0.3959,
-     "fair_odds": 153,
-     "ev": 0.0294,
-     "n_books": 2,
-     "sharps": [
-      "lowvig",
-      "betonlineag"
-     ],
-     "others": [
-      [
-       "lowvig",
-       142
-      ],
-      [
-       "betonlineag",
-       142
-      ]
-     ],
-     "home": "Anaheim Ducks",
-     "away": "Seattle Kraken",
-     "commence": "2026-12-05T03:10:00Z",
-     "logged": {
-      "price": 160,
-      "book": "draftkings",
-      "point": null,
-      "at": "2026-12-03T16:39:26Z"
-     }
-    }
-   ],
+   "last_pull": "2026-12-04T18:05:28Z",
+   "games": 16,
+   "flags": [],
    "watch": []
   }
  }

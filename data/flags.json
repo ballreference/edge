@@ -518,8 +518,8 @@
    "away": "Chicago Blackhawks",
    "commence": "2026-12-05T01:10:00Z",
    "flagged_at": "2026-12-03T16:39:26Z",
-   "last_seen": "2026-12-03T16:39:26Z",
-   "last_ev": 0.0381,
+   "last_seen": "2026-12-04T18:05:28Z",
+   "last_ev": -0.0955,
    "peak_ev": 0.0381,
    "status": "open"
   },
@@ -554,8 +554,8 @@
    "away": "Seattle Kraken",
    "commence": "2026-12-05T03:10:00Z",
    "flagged_at": "2026-12-03T16:39:26Z",
-   "last_seen": "2026-12-03T16:39:26Z",
-   "last_ev": 0.0294,
+   "last_seen": "2026-12-04T18:05:28Z",
+   "last_ev": -0.0437,
    "peak_ev": 0.0294,
    "status": "open"
   }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:11:25Z",
+ "generated": "2026-12-04T18:05:29Z",
  "overall": {
   "n": 8,
   "w": 6,
@@ -153,7 +153,7 @@
     "betonlineag"
    ],
    "flagged_at": "2026-12-03T16:39:26Z",
-   "last_ev": 0.0381,
+   "last_ev": -0.0955,
    "status": "open",
    "result": null,
    "units": null,
@@ -191,7 +191,7 @@
     "betonlineag"
    ],
    "flagged_at": "2026-12-03T16:39:26Z",
-   "last_ev": 0.0294,
+   "last_ev": -0.0437,
    "status": "open",
    "result": null,
    "units": null,
