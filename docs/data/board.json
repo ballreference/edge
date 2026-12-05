@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T09:10:48Z",
+ "generated": "2026-12-05T18:06:53Z",
  "credits": {
-  "remaining": 446,
-  "used": 54
+  "remaining": 432,
+  "used": 68
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,10 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-03 11:39 nfl: routine pull, 29 games, 0 new flag(s), 482 credits left",
-  "12-03 11:39 nba: routine pull, 7 games, 0 new flag(s), 479 credits left",
-  "12-03 11:39 nhl: routine pull, 16 games, 2 new flag(s), 476 credits left",
-  "12-03 11:39 nfl: props for 1 game(s), 3 credits (9/180 this month)",
   "12-03 11:39 nba: props for 3 game(s), 6 credits (15/180 this month)",
   "12-04 13:05 nfl: routine pull, 27 games, 0 new flag(s), 464 credits left",
   "12-04 13:05 nba: routine pull, 4 games, 0 new flag(s), 461 credits left",
@@ -38,7 +34,11 @@
   "12-04 13:05 nba: props for 2 game(s), 4 credits (19/180 this month)",
   "12-04 20:01 nba: close pull, 6 games, 0 new flag(s), 451 credits left",
   "12-04 20:01 nhl: close pull, 16 games, 0 new flag(s), 448 credits left",
-  "12-05 04:10 nhl: 2 closing line(s) recorded, 2 graded"
+  "12-05 04:10 nhl: 2 closing line(s) recorded, 2 graded",
+  "12-05 13:06 nfl: routine pull, 27 games, 0 new flag(s), 443 credits left",
+  "12-05 13:06 nhl: close pull, 18 games, 0 new flag(s), 440 credits left",
+  "12-05 13:06 nba: props for 2 game(s), 4 credits (23/180 this month)",
+  "12-05 13:06 nhl: props for 4 game(s), 4 credits (27/180 this month)"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,10 +59,56 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-04T18:05:27Z",
+   "last_pull": "2026-12-05T18:06:51Z",
    "games": 27,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "h2h",
+     "side": "Philadelphia Eagles",
+     "point": null,
+     "book": "draftkings",
+     "price": -183,
+     "fair_p": 0.6582,
+     "fair_odds": -193,
+     "ev": 0.0179,
+     "n_books": 9,
+     "sharps": [
+      "betonlineag",
+      "lowvig",
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "fanduel",
+       -200
+      ],
+      [
+       "betmgm",
+       -200
+      ],
+      [
+       "pinnacle",
+       -203
+      ],
+      [
+       "betonlineag",
+       -205
+      ],
+      [
+       "lowvig",
+       -205
+      ],
+      [
+       "bovada",
+       -205
+      ]
+     ],
+     "home": "Arizona Cardinals",
+     "away": "Philadelphia Eagles",
+     "commence": "2026-12-06T21:05:00Z"
+    }
+   ]
   },
   "nba": {
    "label": "NBA",
@@ -80,124 +126,10 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-05T01:01:46Z",
-   "games": 12,
+   "last_pull": "2026-12-05T18:06:52Z",
+   "games": 18,
    "flags": [],
-   "watch": [
-    {
-     "market": "spreads",
-     "side": "Detroit Red Wings",
-     "point": 1.5,
-     "book": "betmgm",
-     "price": -160,
-     "fair_p": 0.6268,
-     "fair_odds": -168,
-     "ev": 0.0186,
-     "n_books": 6,
-     "sharps": [
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "draftkings",
-       -180
-      ],
-      [
-       "fanduel",
-       -180
-      ],
-      [
-       "pinnacle",
-       -182
-      ],
-      [
-       "bovada",
-       -183
-      ],
-      [
-       "hardrockbet",
-       -185
-      ],
-      [
-       "betrivers",
-       -186
-      ]
-     ],
-     "home": "Boston Bruins",
-     "away": "Detroit Red Wings",
-     "commence": "2026-12-05T18:10:00Z"
-    },
-    {
-     "market": "totals",
-     "side": "Under",
-     "point": 6.0,
-     "book": "betmgm",
-     "price": -105,
-     "fair_p": 0.521,
-     "fair_odds": -109,
-     "ev": 0.0171,
-     "n_books": 2,
-     "sharps": [
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "pinnacle",
-       -115
-      ],
-      [
-       "bovada",
-       -120
-      ]
-     ],
-     "home": "Boston Bruins",
-     "away": "Detroit Red Wings",
-     "commence": "2026-12-05T18:10:00Z"
-    },
-    {
-     "market": "spreads",
-     "side": "Philadelphia Flyers",
-     "point": 1.5,
-     "book": "betmgm",
-     "price": -120,
-     "fair_p": 0.5543,
-     "fair_odds": -124,
-     "ev": 0.0163,
-     "n_books": 6,
-     "sharps": [
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "fanduel",
-       -130
-      ],
-      [
-       "hardrockbet",
-       -130
-      ],
-      [
-       "draftkings",
-       -135
-      ],
-      [
-       "betrivers",
-       -137
-      ],
-      [
-       "pinnacle",
-       -137
-      ],
-      [
-       "bovada",
-       -137
-      ]
-     ],
-     "home": "Minnesota Wild",
-     "away": "Philadelphia Flyers",
-     "commence": "2026-12-06T01:10:00Z"
-    }
-   ]
+   "watch": []
   }
  }
 }
