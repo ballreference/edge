@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T01:01:46Z",
+ "generated": "2026-12-05T09:10:48Z",
  "credits": {
-  "remaining": 448,
-  "used": 52
+  "remaining": 446,
+  "used": 54
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,7 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-02 08:56 nhl: routine pull, 3 games, 0 new flag(s), 485 credits left",
   "12-03 11:39 nfl: routine pull, 29 games, 0 new flag(s), 482 credits left",
   "12-03 11:39 nba: routine pull, 7 games, 0 new flag(s), 479 credits left",
   "12-03 11:39 nhl: routine pull, 16 games, 2 new flag(s), 476 credits left",
@@ -38,7 +37,8 @@
   "12-04 13:05 nhl: routine pull, 16 games, 0 new flag(s), 458 credits left",
   "12-04 13:05 nba: props for 2 game(s), 4 credits (19/180 this month)",
   "12-04 20:01 nba: close pull, 6 games, 0 new flag(s), 451 credits left",
-  "12-04 20:01 nhl: close pull, 16 games, 0 new flag(s), 448 credits left"
+  "12-04 20:01 nhl: close pull, 16 games, 0 new flag(s), 448 credits left",
+  "12-05 04:10 nhl: 2 closing line(s) recorded, 2 graded"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -67,7 +67,7 @@
   "nba": {
    "label": "NBA",
    "last_pull": "2026-12-05T01:01:45Z",
-   "games": 5,
+   "games": 4,
    "flags": [],
    "watch": []
   },
@@ -81,7 +81,7 @@
   "nhl": {
    "label": "NHL",
    "last_pull": "2026-12-05T01:01:46Z",
-   "games": 15,
+   "games": 12,
    "flags": [],
    "watch": [
     {

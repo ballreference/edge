@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-05T01:01:46Z",
+ "generated": "2026-12-05T09:10:48Z",
  "overall": {
-  "n": 8,
+  "n": 10,
   "w": 6,
-  "l": 2,
+  "l": 4,
   "p": 0,
-  "win_pct": 0.75,
-  "expected_pct": 0.5698,
-  "units": 3.64,
-  "roi": 0.455,
-  "avg_ev": 0.0353,
-  "clv_n": 7,
-  "beat_close_pct": 0.5714,
-  "avg_clv": 0.0076
+  "win_pct": 0.6,
+  "expected_pct": 0.5279,
+  "units": 1.64,
+  "roi": 0.164,
+  "avg_ev": 0.035,
+  "clv_n": 9,
+  "beat_close_pct": 0.4444,
+  "avg_clv": -0.0215
  },
  "by_sport": {
   "NFL": {
@@ -44,18 +44,18 @@
    "avg_clv": -0.1572
   },
   "NHL": {
-   "n": 3,
+   "n": 5,
    "w": 2,
-   "l": 1,
+   "l": 3,
    "p": 0,
-   "win_pct": 0.6667,
-   "expected_pct": 0.615,
-   "units": 0.65,
-   "roi": 0.2167,
-   "avg_ev": 0.0285,
-   "clv_n": 2,
+   "win_pct": 0.4,
+   "expected_pct": 0.5131,
+   "units": -1.35,
+   "roi": -0.27,
+   "avg_ev": 0.0306,
+   "clv_n": 4,
    "beat_close_pct": 0.0,
-   "avg_clv": -0.0214
+   "avg_clv": -0.065
   }
  },
  "by_market": {
@@ -88,34 +88,34 @@
    "avg_clv": -0.0039
   },
   "h2h": {
-   "n": 3,
+   "n": 5,
    "w": 3,
-   "l": 0,
+   "l": 2,
    "p": 0,
-   "win_pct": 1.0,
-   "expected_pct": 0.5564,
-   "units": 2.99,
-   "roi": 0.9967,
-   "avg_ev": 0.0395,
-   "clv_n": 3,
-   "beat_close_pct": 0.6667,
-   "avg_clv": 0.022
+   "win_pct": 0.6,
+   "expected_pct": 0.4779,
+   "units": 0.99,
+   "roi": 0.198,
+   "avg_ev": 0.0372,
+   "clv_n": 5,
+   "beat_close_pct": 0.4,
+   "avg_clv": -0.0303
   }
  },
  "by_ev": {
   "2.5\u20134%": {
-   "n": 6,
+   "n": 8,
    "w": 4,
-   "l": 2,
+   "l": 4,
    "p": 0,
-   "win_pct": 0.6667,
-   "expected_pct": 0.6079,
-   "units": 0.94,
-   "roi": 0.1567,
-   "avg_ev": 0.0311,
-   "clv_n": 5,
-   "beat_close_pct": 0.4,
-   "avg_clv": -0.0156
+   "win_pct": 0.5,
+   "expected_pct": 0.546,
+   "units": -1.06,
+   "roi": -0.1325,
+   "avg_ev": 0.0317,
+   "clv_n": 7,
+   "beat_close_pct": 0.2857,
+   "avg_clv": -0.0466
   },
   "4\u20136%": {
    "n": 2,
@@ -132,45 +132,8 @@
    "avg_clv": 0.0539
   }
  },
- "pending": [
-  {
-   "id": "cb7bf8f46cd3dc0e96887169dd05f2a4|h2h|Chicago Blackhawks",
-   "sport": "nhl",
-   "home": "St Louis Blues",
-   "away": "Chicago Blackhawks",
-   "commence": "2026-12-05T01:10:00Z",
-   "market": "h2h",
-   "side": "Chicago Blackhawks",
-   "point": null,
-   "book": "draftkings",
-   "price": 220,
-   "fair_p": 0.3244,
-   "fair_odds": 208,
-   "ev": 0.0381,
-   "n_books": 2,
-   "sharps": [
-    "lowvig",
-    "betonlineag"
-   ],
-   "flagged_at": "2026-12-03T16:39:26Z",
-   "last_ev": -0.0672,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "final": null,
-   "close": null,
-   "others": [
-    [
-     "lowvig",
-     192
-    ],
-    [
-     "betonlineag",
-     192
-    ]
-   ],
-   "book_name": "DraftKings"
-  },
+ "pending": [],
+ "recent": [
   {
    "id": "e3f669dd03b3990212177a5202480869|h2h|Seattle Kraken",
    "sport": "nhl",
@@ -192,11 +155,20 @@
    ],
    "flagged_at": "2026-12-03T16:39:26Z",
    "last_ev": -0.0583,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "final": null,
-   "close": null,
+   "status": "graded",
+   "result": "L",
+   "units": -1.0,
+   "final": "Seattle Kraken 4 @ Anaheim Ducks 7",
+   "close": {
+    "pulled_at": "2026-12-05T01:01:46Z",
+    "mins_before": 128,
+    "later": true,
+    "point": null,
+    "fair_p": 0.3486,
+    "fair_odds": 187,
+    "clv_ev": -0.0937,
+    "beat": false
+   },
    "others": [
     [
      "lowvig",
@@ -208,9 +180,54 @@
     ]
    ],
    "book_name": "DraftKings"
-  }
- ],
- "recent": [
+  },
+  {
+   "id": "cb7bf8f46cd3dc0e96887169dd05f2a4|h2h|Chicago Blackhawks",
+   "sport": "nhl",
+   "home": "St Louis Blues",
+   "away": "Chicago Blackhawks",
+   "commence": "2026-12-05T01:10:00Z",
+   "market": "h2h",
+   "side": "Chicago Blackhawks",
+   "point": null,
+   "book": "draftkings",
+   "price": 220,
+   "fair_p": 0.3244,
+   "fair_odds": 208,
+   "ev": 0.0381,
+   "n_books": 2,
+   "sharps": [
+    "lowvig",
+    "betonlineag"
+   ],
+   "flagged_at": "2026-12-03T16:39:26Z",
+   "last_ev": -0.0672,
+   "status": "graded",
+   "result": "L",
+   "units": -1.0,
+   "final": "Chicago Blackhawks 0 @ St Louis Blues 3",
+   "close": {
+    "pulled_at": "2026-12-05T01:01:46Z",
+    "mins_before": 8,
+    "later": true,
+    "point": null,
+    "fair_p": 0.2738,
+    "fair_odds": 265,
+    "clv_ev": -0.1238,
+    "beat": false
+   },
+   "others": [
+    [
+     "lowvig",
+     192
+    ],
+    [
+     "betonlineag",
+     192
+    ]
+   ],
+   "book_name": "DraftKings"
+  },
   {
    "id": "1c60a090180de530cfe273a5d6a381e6|h2h|Toronto Raptors",
    "sport": "nba",

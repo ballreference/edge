@@ -521,7 +521,20 @@
    "last_seen": "2026-12-05T01:01:46Z",
    "last_ev": -0.0672,
    "peak_ev": 0.0381,
-   "status": "open"
+   "status": "graded",
+   "close": {
+    "pulled_at": "2026-12-05T01:01:46Z",
+    "mins_before": 8,
+    "later": true,
+    "point": null,
+    "fair_p": 0.2738,
+    "fair_odds": 265,
+    "clv_ev": -0.1238,
+    "beat": false
+   },
+   "result": "L",
+   "units": -1.0,
+   "final": "Chicago Blackhawks 0 @ St Louis Blues 3"
   },
   {
    "market": "h2h",
@@ -557,7 +570,20 @@
    "last_seen": "2026-12-05T01:01:46Z",
    "last_ev": -0.0583,
    "peak_ev": 0.0294,
-   "status": "open"
+   "status": "graded",
+   "close": {
+    "pulled_at": "2026-12-05T01:01:46Z",
+    "mins_before": 128,
+    "later": true,
+    "point": null,
+    "fair_p": 0.3486,
+    "fair_odds": 187,
+    "clv_ev": -0.0937,
+    "beat": false
+   },
+   "result": "L",
+   "units": -1.0,
+   "final": "Seattle Kraken 4 @ Anaheim Ducks 7"
   }
  ]
 }
