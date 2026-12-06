@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T17:13:51Z",
+ "generated": "2026-12-06T23:25:26Z",
  "credits": {
-  "remaining": 387,
-  "used": 113
+  "remaining": 381,
+  "used": 119
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,8 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-04 13:05 nba: props for 2 game(s), 4 credits (19/180 this month)",
-  "12-04 20:01 nba: close pull, 6 games, 0 new flag(s), 451 credits left",
   "12-04 20:01 nhl: close pull, 16 games, 0 new flag(s), 448 credits left",
   "12-05 04:10 nhl: 2 closing line(s) recorded, 2 graded",
   "12-05 13:06 nfl: routine pull, 27 games, 0 new flag(s), 443 credits left",
@@ -38,7 +36,9 @@
   "12-05 19:12 nba: close pull, 9 games, 0 new flag(s), 429 credits left",
   "12-06 12:13 nfl: close pull, 27 games, 0 new flag(s), 426 credits left",
   "12-06 12:13 nhl: close pull, 9 games, 0 new flag(s), 423 credits left",
-  "12-06 12:13 nfl: props for 12 game(s), 36 credits (63/180 this month)"
+  "12-06 12:13 nfl: props for 12 game(s), 36 credits (63/180 this month)",
+  "12-06 18:25 nfl: close pull, 21 games, 0 new flag(s), 384 credits left",
+  "12-06 18:25 nba: close pull, 8 games, 0 new flag(s), 381 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,17 +59,59 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-06T17:13:50Z",
-   "games": 27,
+   "last_pull": "2026-12-06T23:25:26Z",
+   "games": 17,
    "flags": [],
    "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-06T00:12:04Z",
-   "games": 7,
+   "last_pull": "2026-12-06T23:25:26Z",
+   "games": 5,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "h2h",
+     "side": "Atlanta Hawks",
+     "point": null,
+     "book": "espnbet",
+     "price": 155,
+     "fair_p": 0.3967,
+     "fair_odds": 152,
+     "ev": 0.0116,
+     "n_books": 6,
+     "sharps": [],
+     "others": [
+      [
+       "bovada",
+       155
+      ],
+      [
+       "draftkings",
+       146
+      ],
+      [
+       "betmgm",
+       138
+      ],
+      [
+       "fanduel",
+       134
+      ],
+      [
+       "betrivers",
+       130
+      ],
+      [
+       "hardrockbet",
+       125
+      ]
+     ],
+     "home": "Atlanta Hawks",
+     "away": "Boston Celtics",
+     "commence": "2026-12-09T00:10:00Z"
+    }
+   ]
   },
   "mlb": {
    "label": "MLB",
@@ -81,7 +123,7 @@
   "nhl": {
    "label": "NHL",
    "last_pull": "2026-12-06T17:13:50Z",
-   "games": 9,
+   "games": 7,
    "flags": [],
    "watch": []
   }
