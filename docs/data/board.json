@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T07:43:53Z",
+ "generated": "2026-12-06T17:13:51Z",
  "credits": {
-  "remaining": 429,
-  "used": 71
+  "remaining": 387,
+  "used": 113
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-04 13:05 nfl: routine pull, 27 games, 0 new flag(s), 464 credits left",
-  "12-04 13:05 nba: routine pull, 4 games, 0 new flag(s), 461 credits left",
-  "12-04 13:05 nhl: routine pull, 16 games, 0 new flag(s), 458 credits left",
   "12-04 13:05 nba: props for 2 game(s), 4 credits (19/180 this month)",
   "12-04 20:01 nba: close pull, 6 games, 0 new flag(s), 451 credits left",
   "12-04 20:01 nhl: close pull, 16 games, 0 new flag(s), 448 credits left",
@@ -38,7 +35,10 @@
   "12-05 13:06 nhl: close pull, 18 games, 0 new flag(s), 440 credits left",
   "12-05 13:06 nba: props for 2 game(s), 4 credits (23/180 this month)",
   "12-05 13:06 nhl: props for 4 game(s), 4 credits (27/180 this month)",
-  "12-05 19:12 nba: close pull, 9 games, 0 new flag(s), 429 credits left"
+  "12-05 19:12 nba: close pull, 9 games, 0 new flag(s), 429 credits left",
+  "12-06 12:13 nfl: close pull, 27 games, 0 new flag(s), 426 credits left",
+  "12-06 12:13 nhl: close pull, 9 games, 0 new flag(s), 423 credits left",
+  "12-06 12:13 nfl: props for 12 game(s), 36 credits (63/180 this month)"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,56 +59,10 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-05T18:06:51Z",
+   "last_pull": "2026-12-06T17:13:50Z",
    "games": 27,
    "flags": [],
-   "watch": [
-    {
-     "market": "h2h",
-     "side": "Philadelphia Eagles",
-     "point": null,
-     "book": "draftkings",
-     "price": -183,
-     "fair_p": 0.6582,
-     "fair_odds": -193,
-     "ev": 0.0179,
-     "n_books": 9,
-     "sharps": [
-      "betonlineag",
-      "lowvig",
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "fanduel",
-       -200
-      ],
-      [
-       "betmgm",
-       -200
-      ],
-      [
-       "pinnacle",
-       -203
-      ],
-      [
-       "betonlineag",
-       -205
-      ],
-      [
-       "lowvig",
-       -205
-      ],
-      [
-       "bovada",
-       -205
-      ]
-     ],
-     "home": "Arizona Cardinals",
-     "away": "Philadelphia Eagles",
-     "commence": "2026-12-06T21:05:00Z"
-    }
-   ]
+   "watch": []
   },
   "nba": {
    "label": "NBA",
@@ -126,8 +80,8 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-05T18:06:52Z",
-   "games": 6,
+   "last_pull": "2026-12-06T17:13:50Z",
+   "games": 9,
    "flags": [],
    "watch": []
   }
