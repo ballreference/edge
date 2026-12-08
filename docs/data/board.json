@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T08:16:39Z",
+ "generated": "2026-12-08T20:31:39Z",
  "credits": {
-  "remaining": 369,
-  "used": 131
+  "remaining": 360,
+  "used": 140
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-05 13:06 nba: props for 2 game(s), 4 credits (23/180 this month)",
-  "12-05 13:06 nhl: props for 4 game(s), 4 credits (27/180 this month)",
-  "12-05 19:12 nba: close pull, 9 games, 0 new flag(s), 429 credits left",
   "12-06 12:13 nfl: close pull, 27 games, 0 new flag(s), 426 credits left",
   "12-06 12:13 nhl: close pull, 9 games, 0 new flag(s), 423 credits left",
   "12-06 12:13 nfl: props for 12 game(s), 36 credits (63/180 this month)",
@@ -38,7 +35,10 @@
   "12-07 17:57 nfl: close pull, 16 games, 0 new flag(s), 378 credits left",
   "12-07 17:57 nba: close pull, 6 games, 0 new flag(s), 375 credits left",
   "12-07 17:57 nhl: close pull, 13 games, 0 new flag(s), 372 credits left",
-  "12-07 17:57 nfl: props for 1 game(s), 3 credits (66/180 this month)"
+  "12-07 17:57 nfl: props for 1 game(s), 3 credits (66/180 this month)",
+  "12-08 15:31 nfl: routine pull, 21 games, 0 new flag(s), 366 credits left",
+  "12-08 15:31 nba: routine pull, 2 games, 0 new flag(s), 363 credits left",
+  "12-08 15:31 nhl: routine pull, 13 games, 0 new flag(s), 360 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,42 +59,14 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-07T22:57:51Z",
-   "games": 15,
+   "last_pull": "2026-12-08T20:31:38Z",
+   "games": 21,
    "flags": [],
-   "watch": [
-    {
-     "market": "spreads",
-     "side": "Washington Commanders",
-     "point": 3.0,
-     "book": "espnbet",
-     "price": -105,
-     "fair_p": 0.5249,
-     "fair_odds": -110,
-     "ev": 0.0249,
-     "n_books": 2,
-     "sharps": [
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "hardrockbet",
-       -115
-      ],
-      [
-       "pinnacle",
-       -119
-      ]
-     ],
-     "home": "Washington Commanders",
-     "away": "Houston Texans",
-     "commence": "2026-12-13T18:00:00Z"
-    }
-   ]
+   "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-07T22:57:51Z",
+   "last_pull": "2026-12-08T20:31:38Z",
    "games": 2,
    "flags": [],
    "watch": []
@@ -108,8 +80,8 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-07T22:57:51Z",
-   "games": 10,
+   "last_pull": "2026-12-08T20:31:39Z",
+   "games": 13,
    "flags": [],
    "watch": []
   }
