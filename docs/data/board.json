@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:57:52Z",
+ "generated": "2026-12-08T08:16:39Z",
  "credits": {
   "remaining": 369,
   "used": 131
@@ -60,7 +60,7 @@
   "nfl": {
    "label": "NFL",
    "last_pull": "2026-12-07T22:57:51Z",
-   "games": 16,
+   "games": 15,
    "flags": [],
    "watch": [
     {
@@ -95,7 +95,7 @@
   "nba": {
    "label": "NBA",
    "last_pull": "2026-12-07T22:57:51Z",
-   "games": 6,
+   "games": 2,
    "flags": [],
    "watch": []
   },
@@ -109,7 +109,7 @@
   "nhl": {
    "label": "NHL",
    "last_pull": "2026-12-07T22:57:51Z",
-   "games": 13,
+   "games": 10,
    "flags": [],
    "watch": []
   }
