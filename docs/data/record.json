@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:52:32Z",
+ "generated": "2026-12-09T21:15:01Z",
  "overall": {
   "n": 10,
   "w": 6,
@@ -132,7 +132,50 @@
    "avg_clv": 0.0539
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "171aba127aaad3dcbe32a02fc194eb32|spreads|Philadelphia Eagles",
+   "sport": "nfl",
+   "home": "Philadelphia Eagles",
+   "away": "Seattle Seahawks",
+   "commence": "2026-12-19T22:00:00Z",
+   "market": "spreads",
+   "side": "Philadelphia Eagles",
+   "point": 7.5,
+   "book": "fanduel",
+   "price": 100,
+   "fair_p": 0.5129,
+   "fair_odds": -105,
+   "ev": 0.0259,
+   "n_books": 3,
+   "sharps": [
+    "betonlineag",
+    "lowvig"
+   ],
+   "flagged_at": "2026-12-09T21:15:00Z",
+   "last_ev": 0.0259,
+   "status": "open",
+   "result": null,
+   "units": null,
+   "final": null,
+   "close": null,
+   "others": [
+    [
+     "lowvig",
+     -110
+    ],
+    [
+     "betonlineag",
+     -115
+    ],
+    [
+     "draftkings",
+     -117
+    ]
+   ],
+   "book_name": "FanDuel"
+  }
+ ],
  "recent": [
   {
    "id": "e3f669dd03b3990212177a5202480869|h2h|Seattle Kraken",

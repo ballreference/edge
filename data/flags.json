@@ -584,6 +584,46 @@
    "result": "L",
    "units": -1.0,
    "final": "Seattle Kraken 4 @ Anaheim Ducks 7"
+  },
+  {
+   "market": "spreads",
+   "side": "Philadelphia Eagles",
+   "point": 7.5,
+   "book": "fanduel",
+   "price": 100,
+   "fair_p": 0.5129,
+   "fair_odds": -105,
+   "ev": 0.0259,
+   "n_books": 3,
+   "sharps": [
+    "betonlineag",
+    "lowvig"
+   ],
+   "others": [
+    [
+     "lowvig",
+     -110
+    ],
+    [
+     "betonlineag",
+     -115
+    ],
+    [
+     "draftkings",
+     -117
+    ]
+   ],
+   "id": "171aba127aaad3dcbe32a02fc194eb32|spreads|Philadelphia Eagles",
+   "sport": "nfl",
+   "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+   "home": "Philadelphia Eagles",
+   "away": "Seattle Seahawks",
+   "commence": "2026-12-19T22:00:00Z",
+   "flagged_at": "2026-12-09T21:15:00Z",
+   "last_seen": "2026-12-09T21:15:00Z",
+   "last_ev": 0.0259,
+   "peak_ev": 0.0259,
+   "status": "open"
   }
  ]
 }

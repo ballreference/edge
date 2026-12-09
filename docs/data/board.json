@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-09T05:52:32Z",
+ "generated": "2026-12-09T21:15:01Z",
  "credits": {
-  "remaining": 360,
-  "used": 140
+  "remaining": 351,
+  "used": 149
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-06 12:13 nfl: close pull, 27 games, 0 new flag(s), 426 credits left",
-  "12-06 12:13 nhl: close pull, 9 games, 0 new flag(s), 423 credits left",
-  "12-06 12:13 nfl: props for 12 game(s), 36 credits (63/180 this month)",
   "12-06 18:25 nfl: close pull, 21 games, 0 new flag(s), 384 credits left",
   "12-06 18:25 nba: close pull, 8 games, 0 new flag(s), 381 credits left",
   "12-07 17:57 nfl: close pull, 16 games, 0 new flag(s), 378 credits left",
@@ -38,7 +35,10 @@
   "12-07 17:57 nfl: props for 1 game(s), 3 credits (66/180 this month)",
   "12-08 15:31 nfl: routine pull, 21 games, 0 new flag(s), 366 credits left",
   "12-08 15:31 nba: routine pull, 2 games, 0 new flag(s), 363 credits left",
-  "12-08 15:31 nhl: routine pull, 13 games, 0 new flag(s), 360 credits left"
+  "12-08 15:31 nhl: routine pull, 13 games, 0 new flag(s), 360 credits left",
+  "12-09 16:15 nfl: routine pull, 31 games, 1 new flag(s), 357 credits left",
+  "12-09 16:15 nba: routine pull, 8 games, 0 new flag(s), 354 credits left",
+  "12-09 16:15 nhl: close pull, 14 games, 0 new flag(s), 351 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,54 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-08T20:31:38Z",
-   "games": 21,
-   "flags": [],
+   "last_pull": "2026-12-09T21:15:00Z",
+   "games": 31,
+   "flags": [
+    {
+     "market": "spreads",
+     "side": "Philadelphia Eagles",
+     "point": 7.5,
+     "book": "fanduel",
+     "price": 100,
+     "fair_p": 0.5129,
+     "fair_odds": -105,
+     "ev": 0.0259,
+     "n_books": 3,
+     "sharps": [
+      "betonlineag",
+      "lowvig"
+     ],
+     "others": [
+      [
+       "lowvig",
+       -110
+      ],
+      [
+       "betonlineag",
+       -115
+      ],
+      [
+       "draftkings",
+       -117
+      ]
+     ],
+     "home": "Philadelphia Eagles",
+     "away": "Seattle Seahawks",
+     "commence": "2026-12-19T22:00:00Z",
+     "logged": {
+      "price": 100,
+      "book": "fanduel",
+      "point": 7.5,
+      "at": "2026-12-09T21:15:00Z"
+     }
+    }
+   ],
    "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-08T20:31:38Z",
-   "games": 0,
+   "last_pull": "2026-12-09T21:15:00Z",
+   "games": 8,
    "flags": [],
    "watch": []
   },
@@ -80,10 +119,85 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-08T20:31:39Z",
-   "games": 3,
+   "last_pull": "2026-12-09T21:15:00Z",
+   "games": 14,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "spreads",
+     "side": "Buffalo Sabres",
+     "point": 1.5,
+     "book": "betmgm",
+     "price": -225,
+     "fair_p": 0.6994,
+     "fair_odds": -233,
+     "ev": 0.0103,
+     "n_books": 5,
+     "sharps": [],
+     "others": [
+      [
+       "draftkings",
+       -245
+      ],
+      [
+       "hardrockbet",
+       -250
+      ],
+      [
+       "fanduel",
+       -265
+      ],
+      [
+       "espnbet",
+       -265
+      ],
+      [
+       "betrivers",
+       -278
+      ]
+     ],
+     "home": "Buffalo Sabres",
+     "away": "Edmonton Oilers",
+     "commence": "2026-12-11T00:10:00Z"
+    },
+    {
+     "market": "spreads",
+     "side": "Columbus Blue Jackets",
+     "point": 1.5,
+     "book": "draftkings",
+     "price": -175,
+     "fair_p": 0.6427,
+     "fair_odds": -180,
+     "ev": 0.01,
+     "n_books": 5,
+     "sharps": [],
+     "others": [
+      [
+       "betmgm",
+       -175
+      ],
+      [
+       "espnbet",
+       -190
+      ],
+      [
+       "fanduel",
+       -205
+      ],
+      [
+       "hardrockbet",
+       -210
+      ],
+      [
+       "betrivers",
+       -215
+      ]
+     ],
+     "home": "Columbus Blue Jackets",
+     "away": "Minnesota Wild",
+     "commence": "2026-12-11T00:10:00Z"
+    }
+   ]
   }
  }
 }
