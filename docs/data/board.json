@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T20:59:24Z",
+ "generated": "2026-12-12T11:12:00Z",
  "credits": {
-  "remaining": 342,
-  "used": 158
+  "remaining": 333,
+  "used": 167
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-07 17:57 nba: close pull, 6 games, 0 new flag(s), 375 credits left",
-  "12-07 17:57 nhl: close pull, 13 games, 0 new flag(s), 372 credits left",
-  "12-07 17:57 nfl: props for 1 game(s), 3 credits (66/180 this month)",
   "12-08 15:31 nfl: routine pull, 21 games, 0 new flag(s), 366 credits left",
   "12-08 15:31 nba: routine pull, 2 games, 0 new flag(s), 363 credits left",
   "12-08 15:31 nhl: routine pull, 13 games, 0 new flag(s), 360 credits left",
@@ -38,7 +35,10 @@
   "12-09 16:15 nhl: close pull, 14 games, 0 new flag(s), 351 credits left",
   "12-10 22:34 nfl: routine pull, 29 games, 0 new flag(s), 348 credits left",
   "12-10 22:34 nba: close pull, 8 games, 0 new flag(s), 345 credits left",
-  "12-10 22:34 nhl: routine pull, 7 games, 0 new flag(s), 342 credits left"
+  "12-10 22:34 nhl: routine pull, 7 games, 0 new flag(s), 342 credits left",
+  "12-12 06:11 nfl: routine pull, 30 games, 0 new flag(s), 339 credits left",
+  "12-12 06:11 nba: routine pull, 8 games, 0 new flag(s), 336 credits left",
+  "12-12 06:12 nhl: routine pull, 13 games, 0 new flag(s), 333 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,61 +59,15 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-11T03:34:39Z",
-   "games": 28,
+   "last_pull": "2026-12-12T11:11:59Z",
+   "games": 30,
    "flags": [],
-   "watch": [
-    {
-     "market": "h2h",
-     "side": "Chicago Bears",
-     "point": null,
-     "book": "draftkings",
-     "price": -1260,
-     "fair_p": 0.9366,
-     "fair_odds": -1478,
-     "ev": 0.0109,
-     "n_books": 9,
-     "sharps": [
-      "lowvig",
-      "betonlineag",
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "betmgm",
-       -1600
-      ],
-      [
-       "pinnacle",
-       -1650
-      ],
-      [
-       "betrivers",
-       -1667
-      ],
-      [
-       "lowvig",
-       -1700
-      ],
-      [
-       "betonlineag",
-       -1700
-      ],
-      [
-       "bovada",
-       -1725
-      ]
-     ],
-     "home": "Miami Dolphins",
-     "away": "Chicago Bears",
-     "commence": "2026-12-13T18:00:00Z"
-    }
-   ]
+   "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-11T03:34:39Z",
-   "games": 1,
+   "last_pull": "2026-12-12T11:11:59Z",
+   "games": 8,
    "flags": [],
    "watch": []
   },
@@ -126,10 +80,56 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-11T03:34:39Z",
-   "games": 4,
+   "last_pull": "2026-12-12T11:12:00Z",
+   "games": 13,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "spreads",
+     "side": "Columbus Blue Jackets",
+     "point": 1.5,
+     "book": "betmgm",
+     "price": -220,
+     "fair_p": 0.6951,
+     "fair_odds": -228,
+     "ev": 0.011,
+     "n_books": 9,
+     "sharps": [
+      "betonlineag",
+      "lowvig",
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "espnbet",
+       -235
+      ],
+      [
+       "pinnacle",
+       -242
+      ],
+      [
+       "bovada",
+       -245
+      ],
+      [
+       "draftkings",
+       -250
+      ],
+      [
+       "betrivers",
+       -250
+      ],
+      [
+       "hardrockbet",
+       -250
+      ]
+     ],
+     "home": "Columbus Blue Jackets",
+     "away": "Montr\u00e9al Canadiens",
+     "commence": "2026-12-12T18:10:00Z"
+    }
+   ]
   }
  }
 }
