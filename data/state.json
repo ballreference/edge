@@ -1,24 +1,24 @@
 {
- "credits_remaining": 327,
- "credits_used": 173,
+ "credits_remaining": 306,
+ "credits_used": 194,
  "last_pull": {
-  "nfl": "2026-12-12T11:11:59Z",
+  "nfl": "2026-12-13T17:56:13Z",
   "mlb": "2026-10-28T23:16:39Z",
-  "nhl": "2026-12-13T02:59:34Z",
-  "nba": "2026-12-13T02:59:33Z"
+  "nhl": "2026-12-13T17:56:14Z",
+  "nba": "2026-12-13T17:56:13Z"
  },
  "close_pulls": {
   "mlb": {
    "2026-10-28": 1
   },
   "nfl": {
-   "2026-12-07": 1
+   "2026-12-13": 1
   },
   "nhl": {
-   "2026-12-12": 1
+   "2026-12-13": 1
   },
   "nba": {
-   "2026-12-12": 1
+   "2026-12-13": 1
   }
  },
  "last_scores": {
@@ -27,10 +27,6 @@
   "nba": "2026-11-07T07:16:09Z"
  },
  "log": [
-  "11-27 15:00 nhl: close pull, 28 games, 0 new flag(s), 42 credits left",
-  "11-27 21:44 nba: routine pull, 15 games, 0 new flag(s), 39 credits left",
-  "11-28 15:14 nfl: routine pull, 22 games, 0 new flag(s), 36 credits left",
-  "11-28 15:14 nba: close pull, 9 games, 0 new flag(s), 33 credits left",
   "11-28 15:14 nhl: close pull, 15 games, 0 new flag(s), 30 credits left",
   "11-29 12:56 nfl: close pull, 22 games, 0 new flag(s), 27 credits left",
   "11-29 12:56 nba: close pull, 14 games, 0 new flag(s), 24 credits left",
@@ -86,7 +82,11 @@
   "12-12 06:11 nba: routine pull, 8 games, 0 new flag(s), 336 credits left",
   "12-12 06:12 nhl: routine pull, 13 games, 0 new flag(s), 333 credits left",
   "12-12 21:59 nba: close pull, 12 games, 0 new flag(s), 330 credits left",
-  "12-12 21:59 nhl: close pull, 10 games, 0 new flag(s), 327 credits left"
+  "12-12 21:59 nhl: close pull, 10 games, 0 new flag(s), 327 credits left",
+  "12-13 12:56 nfl: close pull, 29 games, 0 new flag(s), 324 credits left",
+  "12-13 12:56 nba: close pull, 6 games, 0 new flag(s), 321 credits left",
+  "12-13 12:56 nhl: close pull, 9 games, 0 new flag(s), 318 credits left",
+  "12-13 12:56 nfl: props for 4 game(s), 12 credits (78/180 this month)"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -104,14 +104,14 @@
    "betrivers": 16
   }
  },
- "last_run": "2026-12-13T02:59:34Z",
+ "last_run": "2026-12-13T17:56:15Z",
  "last_errors": [],
  "props_month": {
   "month": "2026-12",
-  "spent": 66
+  "spent": 78
  },
  "props_pulled": {
-  "nfl": "2026-12-12",
+  "nfl": "2026-12-13",
   "nba": "2026-12-05",
   "nhl": "2026-12-05",
   "mlb": "2026-10-31"
