@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T11:12:00Z",
+ "generated": "2026-12-13T02:59:34Z",
  "credits": {
-  "remaining": 333,
-  "used": 167
+  "remaining": 327,
+  "used": 173
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,8 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-08 15:31 nfl: routine pull, 21 games, 0 new flag(s), 366 credits left",
-  "12-08 15:31 nba: routine pull, 2 games, 0 new flag(s), 363 credits left",
   "12-08 15:31 nhl: routine pull, 13 games, 0 new flag(s), 360 credits left",
   "12-09 16:15 nfl: routine pull, 31 games, 1 new flag(s), 357 credits left",
   "12-09 16:15 nba: routine pull, 8 games, 0 new flag(s), 354 credits left",
@@ -38,7 +36,9 @@
   "12-10 22:34 nhl: routine pull, 7 games, 0 new flag(s), 342 credits left",
   "12-12 06:11 nfl: routine pull, 30 games, 0 new flag(s), 339 credits left",
   "12-12 06:11 nba: routine pull, 8 games, 0 new flag(s), 336 credits left",
-  "12-12 06:12 nhl: routine pull, 13 games, 0 new flag(s), 333 credits left"
+  "12-12 06:12 nhl: routine pull, 13 games, 0 new flag(s), 333 credits left",
+  "12-12 21:59 nba: close pull, 12 games, 0 new flag(s), 330 credits left",
+  "12-12 21:59 nhl: close pull, 10 games, 0 new flag(s), 327 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -66,8 +66,8 @@
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-12T11:11:59Z",
-   "games": 8,
+   "last_pull": "2026-12-13T02:59:33Z",
+   "games": 7,
    "flags": [],
    "watch": []
   },
@@ -80,19 +80,51 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-12T11:12:00Z",
-   "games": 13,
+   "last_pull": "2026-12-13T02:59:34Z",
+   "games": 6,
    "flags": [],
    "watch": [
     {
-     "market": "spreads",
-     "side": "Columbus Blue Jackets",
-     "point": 1.5,
+     "market": "totals",
+     "side": "Over",
+     "point": 7.0,
      "book": "betmgm",
-     "price": -220,
-     "fair_p": 0.6951,
-     "fair_odds": -228,
-     "ev": 0.011,
+     "price": 105,
+     "fair_p": 0.4953,
+     "fair_odds": 102,
+     "ev": 0.0154,
+     "n_books": 3,
+     "sharps": [
+      "betonlineag",
+      "lowvig"
+     ],
+     "others": [
+      [
+       "betonlineag",
+       -106
+      ],
+      [
+       "lowvig",
+       -106
+      ],
+      [
+       "bovada",
+       -108
+      ]
+     ],
+     "home": "Toronto Maple Leafs",
+     "away": "Anaheim Ducks",
+     "commence": "2026-12-14T00:10:00Z"
+    },
+    {
+     "market": "spreads",
+     "side": "Seattle Kraken",
+     "point": 1.5,
+     "book": "fanduel",
+     "price": -142,
+     "fair_p": 0.5955,
+     "fair_odds": -147,
+     "ev": 0.0148,
      "n_books": 9,
      "sharps": [
       "betonlineag",
@@ -101,33 +133,33 @@
      ],
      "others": [
       [
-       "espnbet",
-       -235
+       "draftkings",
+       -155
       ],
       [
-       "pinnacle",
-       -242
+       "betonlineag",
+       -155
+      ],
+      [
+       "lowvig",
+       -155
       ],
       [
        "bovada",
-       -245
+       -155
       ],
       [
-       "draftkings",
-       -250
+       "pinnacle",
+       -156
       ],
       [
-       "betrivers",
-       -250
-      ],
-      [
-       "hardrockbet",
-       -250
+       "betmgm",
+       -160
       ]
      ],
-     "home": "Columbus Blue Jackets",
-     "away": "Montr\u00e9al Canadiens",
-     "commence": "2026-12-12T18:10:00Z"
+     "home": "Seattle Kraken",
+     "away": "Nashville Predators",
+     "commence": "2026-12-13T03:10:00Z"
     }
    ]
   }
