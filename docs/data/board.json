@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T07:59:53Z",
+ "generated": "2026-12-15T05:16:59Z",
  "credits": {
-  "remaining": 306,
-  "used": 194
+  "remaining": 297,
+  "used": 203
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-10 22:34 nfl: routine pull, 29 games, 0 new flag(s), 348 credits left",
-  "12-10 22:34 nba: close pull, 8 games, 0 new flag(s), 345 credits left",
-  "12-10 22:34 nhl: routine pull, 7 games, 0 new flag(s), 342 credits left",
   "12-12 06:11 nfl: routine pull, 30 games, 0 new flag(s), 339 credits left",
   "12-12 06:11 nba: routine pull, 8 games, 0 new flag(s), 336 credits left",
   "12-12 06:12 nhl: routine pull, 13 games, 0 new flag(s), 333 credits left",
@@ -38,7 +35,10 @@
   "12-13 12:56 nfl: close pull, 29 games, 0 new flag(s), 324 credits left",
   "12-13 12:56 nba: close pull, 6 games, 0 new flag(s), 321 credits left",
   "12-13 12:56 nhl: close pull, 9 games, 0 new flag(s), 318 credits left",
-  "12-13 12:56 nfl: props for 4 game(s), 12 credits (78/180 this month)"
+  "12-13 12:56 nfl: props for 4 game(s), 12 credits (78/180 this month)",
+  "12-15 00:16 nfl: routine pull, 16 games, 1 new flag(s), 303 credits left",
+  "12-15 00:16 nba: routine pull, 3 games, 0 new flag(s), 300 credits left",
+  "12-15 00:16 nhl: routine pull, 12 games, 0 new flag(s), 297 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,152 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-13T17:56:13Z",
+   "last_pull": "2026-12-15T05:16:59Z",
    "games": 16,
-   "flags": [],
-   "watch": []
+   "flags": [
+    {
+     "market": "h2h",
+     "side": "Jacksonville Jaguars",
+     "point": null,
+     "book": "fanduel",
+     "price": 106,
+     "fair_p": 0.5363,
+     "fair_odds": -116,
+     "ev": 0.1048,
+     "n_books": 7,
+     "sharps": [
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "espnbet",
+       100
+      ],
+      [
+       "hardrockbet",
+       -110
+      ],
+      [
+       "draftkings",
+       -114
+      ],
+      [
+       "bovada",
+       -115
+      ],
+      [
+       "betrivers",
+       -137
+      ],
+      [
+       "betmgm",
+       -140
+      ]
+     ],
+     "home": "Houston Texans",
+     "away": "Jacksonville Jaguars",
+     "commence": "2026-12-20T18:00:00Z",
+     "logged": {
+      "price": 106,
+      "book": "fanduel",
+      "point": null,
+      "at": "2026-12-15T05:16:59Z"
+     }
+    }
+   ],
+   "watch": [
+    {
+     "market": "spreads",
+     "side": "Pittsburgh Steelers",
+     "point": -2.5,
+     "book": "espnbet",
+     "price": 100,
+     "fair_p": 0.5118,
+     "fair_odds": -105,
+     "ev": 0.0237,
+     "n_books": 7,
+     "sharps": [
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "fanduel",
+       -112
+      ],
+      [
+       "pinnacle",
+       -112
+      ],
+      [
+       "draftkings",
+       -115
+      ],
+      [
+       "betmgm",
+       -115
+      ],
+      [
+       "hardrockbet",
+       -115
+      ],
+      [
+       "bovada",
+       -115
+      ]
+     ],
+     "home": "Pittsburgh Steelers",
+     "away": "Baltimore Ravens",
+     "commence": "2026-12-20T18:00:00Z"
+    },
+    {
+     "market": "h2h",
+     "side": "Houston Texans",
+     "point": null,
+     "book": "betmgm",
+     "price": 115,
+     "fair_p": 0.4743,
+     "fair_odds": 111,
+     "ev": 0.0197,
+     "n_books": 7,
+     "sharps": [
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "pinnacle",
+       125
+      ],
+      [
+       "betrivers",
+       110
+      ],
+      [
+       "draftkings",
+       -104
+      ],
+      [
+       "bovada",
+       -105
+      ],
+      [
+       "hardrockbet",
+       -110
+      ],
+      [
+       "espnbet",
+       -120
+      ]
+     ],
+     "home": "Houston Texans",
+     "away": "Jacksonville Jaguars",
+     "commence": "2026-12-20T18:00:00Z"
+    }
+   ]
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-13T17:56:13Z",
-   "games": 0,
+   "last_pull": "2026-12-15T05:16:59Z",
+   "games": 2,
    "flags": [],
    "watch": []
   },
@@ -80,8 +217,8 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-13T17:56:14Z",
-   "games": 5,
+   "last_pull": "2026-12-15T05:16:59Z",
+   "games": 11,
    "flags": [],
    "watch": []
   }
