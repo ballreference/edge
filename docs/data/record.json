@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:16:59Z",
+ "generated": "2026-12-16T01:18:10Z",
  "overall": {
   "n": 10,
   "w": 6,
@@ -194,7 +194,7 @@
     "pinnacle"
    ],
    "flagged_at": "2026-12-15T05:16:59Z",
-   "last_ev": 0.1048,
+   "last_ev": -0.0153,
    "status": "open",
    "result": null,
    "units": null,
