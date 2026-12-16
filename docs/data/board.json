@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T12:29:49Z",
+ "generated": "2026-12-16T21:48:17Z",
  "credits": {
-  "remaining": 288,
-  "used": 212
+  "remaining": 279,
+  "used": 221
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-12 21:59 nba: close pull, 12 games, 0 new flag(s), 330 credits left",
-  "12-12 21:59 nhl: close pull, 10 games, 0 new flag(s), 327 credits left",
-  "12-13 12:56 nfl: close pull, 29 games, 0 new flag(s), 324 credits left",
   "12-13 12:56 nba: close pull, 6 games, 0 new flag(s), 321 credits left",
   "12-13 12:56 nhl: close pull, 9 games, 0 new flag(s), 318 credits left",
   "12-13 12:56 nfl: props for 4 game(s), 12 credits (78/180 this month)",
@@ -38,7 +35,10 @@
   "12-15 00:16 nhl: routine pull, 12 games, 0 new flag(s), 297 credits left",
   "12-15 20:18 nfl: routine pull, 32 games, 0 new flag(s), 294 credits left",
   "12-15 20:18 nba: close pull, 9 games, 0 new flag(s), 291 credits left",
-  "12-15 20:18 nhl: close pull, 15 games, 0 new flag(s), 288 credits left"
+  "12-15 20:18 nhl: close pull, 15 games, 0 new flag(s), 288 credits left",
+  "12-16 16:48 nfl: routine pull, 32 games, 1 new flag(s), 285 credits left",
+  "12-16 16:48 nba: close pull, 13 games, 0 new flag(s), 282 credits left",
+  "12-16 16:48 nhl: close pull, 12 games, 0 new flag(s), 279 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,113 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-16T01:18:08Z",
+   "last_pull": "2026-12-16T21:48:17Z",
    "games": 32,
-   "flags": [],
-   "watch": []
+   "flags": [
+    {
+     "market": "h2h",
+     "side": "Philadelphia Eagles",
+     "point": null,
+     "book": "fanduel",
+     "price": 610,
+     "fair_p": 0.1483,
+     "fair_odds": 574,
+     "ev": 0.0527,
+     "n_books": 9,
+     "sharps": [
+      "betonlineag",
+      "lowvig",
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "betrivers",
+       500
+      ],
+      [
+       "betmgm",
+       500
+      ],
+      [
+       "hardrockbet",
+       500
+      ],
+      [
+       "espnbet",
+       475
+      ],
+      [
+       "draftkings",
+       466
+      ],
+      [
+       "bovada",
+       450
+      ]
+     ],
+     "home": "Philadelphia Eagles",
+     "away": "Seattle Seahawks",
+     "commence": "2026-12-19T22:00:00Z",
+     "logged": {
+      "price": 610,
+      "book": "fanduel",
+      "point": null,
+      "at": "2026-12-16T21:48:17Z"
+     }
+    }
+   ],
+   "watch": [
+    {
+     "market": "h2h",
+     "side": "New Orleans Saints",
+     "point": null,
+     "book": "draftkings",
+     "price": 282,
+     "fair_p": 0.2663,
+     "fair_odds": 276,
+     "ev": 0.0172,
+     "n_books": 9,
+     "sharps": [
+      "lowvig",
+      "betonlineag",
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "fanduel",
+       250
+      ],
+      [
+       "betmgm",
+       250
+      ],
+      [
+       "bovada",
+       250
+      ],
+      [
+       "pinnacle",
+       248
+      ],
+      [
+       "lowvig",
+       241
+      ],
+      [
+       "betonlineag",
+       241
+      ]
+     ],
+     "home": "Tampa Bay Buccaneers",
+     "away": "New Orleans Saints",
+     "commence": "2026-12-20T18:00:00Z"
+    }
+   ]
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-16T01:18:09Z",
-   "games": 7,
+   "last_pull": "2026-12-16T21:48:17Z",
+   "games": 13,
    "flags": [],
    "watch": []
   },
@@ -80,8 +178,8 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-16T01:18:09Z",
-   "games": 4,
+   "last_pull": "2026-12-16T21:48:17Z",
+   "games": 12,
    "flags": [],
    "watch": []
   }

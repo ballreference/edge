@@ -1,11 +1,11 @@
 {
- "credits_remaining": 288,
- "credits_used": 212,
+ "credits_remaining": 279,
+ "credits_used": 221,
  "last_pull": {
-  "nfl": "2026-12-16T01:18:08Z",
+  "nfl": "2026-12-16T21:48:17Z",
   "mlb": "2026-10-28T23:16:39Z",
-  "nhl": "2026-12-16T01:18:09Z",
-  "nba": "2026-12-16T01:18:09Z"
+  "nhl": "2026-12-16T21:48:17Z",
+  "nba": "2026-12-16T21:48:17Z"
  },
  "close_pulls": {
   "mlb": {
@@ -15,10 +15,10 @@
    "2026-12-13": 1
   },
   "nhl": {
-   "2026-12-15": 1
+   "2026-12-16": 1
   },
   "nba": {
-   "2026-12-15": 1
+   "2026-12-16": 1
   }
  },
  "last_scores": {
@@ -27,9 +27,6 @@
   "nba": "2026-11-07T07:16:09Z"
  },
  "log": [
-  "11-29 19:24 nfl: close pull, 18 games, 0 new flag(s), 18 credits left",
-  "11-30 18:26 nfl: close pull, 15 games, 0 new flag(s), 15 credits left",
-  "11-30 18:26 nba: close pull, 11 games, 0 new flag(s), 12 credits left",
   "11-30 18:26 nhl: close pull, 14 games, 0 new flag(s), 9 credits left",
   "11-30 18:26 nfl: props stopped at 0 games to protect credits",
   "11-30 18:26 nfl: props for 0 game(s), 0 credits (156/180 this month)",
@@ -86,7 +83,10 @@
   "12-15 00:16 nhl: routine pull, 12 games, 0 new flag(s), 297 credits left",
   "12-15 20:18 nfl: routine pull, 32 games, 0 new flag(s), 294 credits left",
   "12-15 20:18 nba: close pull, 9 games, 0 new flag(s), 291 credits left",
-  "12-15 20:18 nhl: close pull, 15 games, 0 new flag(s), 288 credits left"
+  "12-15 20:18 nhl: close pull, 15 games, 0 new flag(s), 288 credits left",
+  "12-16 16:48 nfl: routine pull, 32 games, 1 new flag(s), 285 credits left",
+  "12-16 16:48 nba: close pull, 13 games, 0 new flag(s), 282 credits left",
+  "12-16 16:48 nhl: close pull, 12 games, 0 new flag(s), 279 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -104,14 +104,14 @@
    "betrivers": 16
   }
  },
- "last_run": "2026-12-16T12:29:49Z",
+ "last_run": "2026-12-16T21:48:17Z",
  "last_errors": [],
  "props_month": {
   "month": "2026-12",
   "spent": 78
  },
  "props_pulled": {
-  "nfl": "2026-12-15",
+  "nfl": "2026-12-16",
   "nba": "2026-12-05",
   "nhl": "2026-12-05",
   "mlb": "2026-10-31"

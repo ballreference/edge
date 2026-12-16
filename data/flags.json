@@ -671,9 +671,62 @@
    "away": "Jacksonville Jaguars",
    "commence": "2026-12-20T18:00:00Z",
    "flagged_at": "2026-12-15T05:16:59Z",
-   "last_seen": "2026-12-16T01:18:08Z",
-   "last_ev": -0.0153,
+   "last_seen": "2026-12-16T21:48:17Z",
+   "last_ev": -0.0398,
    "peak_ev": 0.1048,
+   "status": "open"
+  },
+  {
+   "market": "h2h",
+   "side": "Philadelphia Eagles",
+   "point": null,
+   "book": "fanduel",
+   "price": 610,
+   "fair_p": 0.1483,
+   "fair_odds": 574,
+   "ev": 0.0527,
+   "n_books": 9,
+   "sharps": [
+    "betonlineag",
+    "lowvig",
+    "pinnacle"
+   ],
+   "others": [
+    [
+     "betrivers",
+     500
+    ],
+    [
+     "betmgm",
+     500
+    ],
+    [
+     "hardrockbet",
+     500
+    ],
+    [
+     "espnbet",
+     475
+    ],
+    [
+     "draftkings",
+     466
+    ],
+    [
+     "bovada",
+     450
+    ]
+   ],
+   "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|Philadelphia Eagles",
+   "sport": "nfl",
+   "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+   "home": "Philadelphia Eagles",
+   "away": "Seattle Seahawks",
+   "commence": "2026-12-19T22:00:00Z",
+   "flagged_at": "2026-12-16T21:48:17Z",
+   "last_seen": "2026-12-16T21:48:17Z",
+   "last_ev": 0.0527,
+   "peak_ev": 0.0527,
    "status": "open"
   }
  ]
