@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T13:58:19Z",
+ "generated": "2026-12-18T18:58:53Z",
  "credits": {
-  "remaining": 264,
-  "used": 236
+  "remaining": 252,
+  "used": 248
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-15 00:16 nhl: routine pull, 12 games, 0 new flag(s), 297 credits left",
-  "12-15 20:18 nfl: routine pull, 32 games, 0 new flag(s), 294 credits left",
-  "12-15 20:18 nba: close pull, 9 games, 0 new flag(s), 291 credits left",
   "12-15 20:18 nhl: close pull, 15 games, 0 new flag(s), 288 credits left",
   "12-16 16:48 nfl: routine pull, 32 games, 1 new flag(s), 285 credits left",
   "12-16 16:48 nba: close pull, 13 games, 0 new flag(s), 282 credits left",
@@ -38,7 +35,10 @@
   "12-17 16:17 nfl: routine pull, 32 games, 0 new flag(s), 273 credits left",
   "12-17 16:17 nba: close pull, 7 games, 0 new flag(s), 270 credits left",
   "12-17 16:17 nhl: close pull, 16 games, 0 new flag(s), 267 credits left",
-  "12-17 19:43 nfl: close pull, 32 games, 0 new flag(s), 264 credits left"
+  "12-17 19:43 nfl: close pull, 32 games, 0 new flag(s), 264 credits left",
+  "12-18 13:58 nba: routine pull, 12 games, 0 new flag(s), 261 credits left",
+  "12-18 13:58 nhl: routine pull, 17 games, 0 new flag(s), 258 credits left",
+  "12-18 13:58 nba: props for 3 game(s), 6 credits (87/180 this month)"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -66,8 +66,8 @@
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-17T21:17:11Z",
-   "games": 4,
+   "last_pull": "2026-12-18T18:58:52Z",
+   "games": 12,
    "flags": [],
    "watch": []
   },
@@ -80,10 +80,51 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-17T21:17:11Z",
-   "games": 8,
+   "last_pull": "2026-12-18T18:58:52Z",
+   "games": 16,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "totals",
+     "side": "Over",
+     "point": 6.5,
+     "book": "fanduel",
+     "price": 100,
+     "fair_p": 0.5051,
+     "fair_odds": -102,
+     "ev": 0.0101,
+     "n_books": 5,
+     "sharps": [
+      "lowvig",
+      "betonlineag"
+     ],
+     "others": [
+      [
+       "betmgm",
+       -110
+      ],
+      [
+       "lowvig",
+       -111
+      ],
+      [
+       "betonlineag",
+       -111
+      ],
+      [
+       "draftkings",
+       -112
+      ],
+      [
+       "betrivers",
+       -113
+      ]
+     ],
+     "home": "Washington Capitals",
+     "away": "St Louis Blues",
+     "commence": "2026-12-20T00:10:00Z"
+    }
+   ]
   }
  }
 }
