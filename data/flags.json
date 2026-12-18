@@ -671,8 +671,8 @@
    "away": "Jacksonville Jaguars",
    "commence": "2026-12-20T18:00:00Z",
    "flagged_at": "2026-12-15T05:16:59Z",
-   "last_seen": "2026-12-17T21:17:11Z",
-   "last_ev": -0.0213,
+   "last_seen": "2026-12-18T00:43:15Z",
+   "last_ev": -0.0317,
    "peak_ev": 0.1048,
    "status": "open"
   },
@@ -724,8 +724,8 @@
    "away": "Seattle Seahawks",
    "commence": "2026-12-19T22:00:00Z",
    "flagged_at": "2026-12-16T21:48:17Z",
-   "last_seen": "2026-12-17T21:17:11Z",
-   "last_ev": -0.0346,
+   "last_seen": "2026-12-18T00:43:15Z",
+   "last_ev": -0.0342,
    "peak_ev": 0.0527,
    "status": "open"
   }
