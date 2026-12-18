@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:58:53Z",
+ "generated": "2026-12-18T22:51:18Z",
  "overall": {
   "n": 10,
   "w": 6,
@@ -134,6 +134,61 @@
  },
  "pending": [
   {
+   "id": "ce2e98943ea5c6540da03670737b9fd1|h2h|Washington Wizards",
+   "sport": "nba",
+   "home": "Washington Wizards",
+   "away": "New York Knicks",
+   "commence": "2026-12-19T00:10:00Z",
+   "market": "h2h",
+   "side": "Washington Wizards",
+   "point": null,
+   "book": "espnbet",
+   "price": 290,
+   "fair_p": 0.2755,
+   "fair_odds": 263,
+   "ev": 0.0744,
+   "n_books": 9,
+   "sharps": [
+    "betonlineag",
+    "lowvig",
+    "pinnacle"
+   ],
+   "flagged_at": "2026-12-18T22:51:18Z",
+   "last_ev": 0.0744,
+   "status": "open",
+   "result": null,
+   "units": null,
+   "final": null,
+   "close": null,
+   "others": [
+    [
+     "betrivers",
+     290
+    ],
+    [
+     "fanduel",
+     280
+    ],
+    [
+     "hardrockbet",
+     260
+    ],
+    [
+     "bovada",
+     255
+    ],
+    [
+     "betmgm",
+     240
+    ],
+    [
+     "pinnacle",
+     223
+    ]
+   ],
+   "book_name": "theScore Bet"
+  },
+  {
    "id": "171aba127aaad3dcbe32a02fc194eb32|spreads|Philadelphia Eagles",
    "sport": "nfl",
    "home": "Philadelphia Eagles",
@@ -196,7 +251,7 @@
     "pinnacle"
    ],
    "flagged_at": "2026-12-16T21:48:17Z",
-   "last_ev": -0.0342,
+   "last_ev": -0.031,
    "status": "open",
    "result": null,
    "units": null,
@@ -249,7 +304,7 @@
     "pinnacle"
    ],
    "flagged_at": "2026-12-15T05:16:59Z",
-   "last_ev": -0.0317,
+   "last_ev": -0.0416,
    "status": "open",
    "result": null,
    "units": null,

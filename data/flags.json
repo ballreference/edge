@@ -671,8 +671,8 @@
    "away": "Jacksonville Jaguars",
    "commence": "2026-12-20T18:00:00Z",
    "flagged_at": "2026-12-15T05:16:59Z",
-   "last_seen": "2026-12-18T00:43:15Z",
-   "last_ev": -0.0317,
+   "last_seen": "2026-12-18T22:51:17Z",
+   "last_ev": -0.0416,
    "peak_ev": 0.1048,
    "status": "open"
   },
@@ -724,9 +724,62 @@
    "away": "Seattle Seahawks",
    "commence": "2026-12-19T22:00:00Z",
    "flagged_at": "2026-12-16T21:48:17Z",
-   "last_seen": "2026-12-18T00:43:15Z",
-   "last_ev": -0.0342,
+   "last_seen": "2026-12-18T22:51:17Z",
+   "last_ev": -0.031,
    "peak_ev": 0.0527,
+   "status": "open"
+  },
+  {
+   "market": "h2h",
+   "side": "Washington Wizards",
+   "point": null,
+   "book": "espnbet",
+   "price": 290,
+   "fair_p": 0.2755,
+   "fair_odds": 263,
+   "ev": 0.0744,
+   "n_books": 9,
+   "sharps": [
+    "betonlineag",
+    "lowvig",
+    "pinnacle"
+   ],
+   "others": [
+    [
+     "betrivers",
+     290
+    ],
+    [
+     "fanduel",
+     280
+    ],
+    [
+     "hardrockbet",
+     260
+    ],
+    [
+     "bovada",
+     255
+    ],
+    [
+     "betmgm",
+     240
+    ],
+    [
+     "pinnacle",
+     223
+    ]
+   ],
+   "id": "ce2e98943ea5c6540da03670737b9fd1|h2h|Washington Wizards",
+   "sport": "nba",
+   "event_id": "ce2e98943ea5c6540da03670737b9fd1",
+   "home": "Washington Wizards",
+   "away": "New York Knicks",
+   "commence": "2026-12-19T00:10:00Z",
+   "flagged_at": "2026-12-18T22:51:18Z",
+   "last_seen": "2026-12-18T22:51:18Z",
+   "last_ev": 0.0744,
+   "peak_ev": 0.0744,
    "status": "open"
   }
  ]
