@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T02:16:25Z",
+ "generated": "2026-12-19T08:00:00Z",
  "overall": {
-  "n": 10,
-  "w": 6,
+  "n": 11,
+  "w": 7,
   "l": 4,
   "p": 0,
-  "win_pct": 0.6,
-  "expected_pct": 0.5279,
-  "units": 1.64,
-  "roi": 0.164,
-  "avg_ev": 0.035,
+  "win_pct": 0.6364,
+  "expected_pct": 0.5049,
+  "units": 4.54,
+  "roi": 0.4127,
+  "avg_ev": 0.0386,
   "clv_n": 9,
   "beat_close_pct": 0.4444,
   "avg_clv": -0.0215
@@ -30,15 +30,15 @@
    "avg_clv": 0.0818
   },
   "NBA": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "l": 0,
    "p": 0,
    "win_pct": 1.0,
-   "expected_pct": 0.7235,
-   "units": 0.42,
-   "roi": 0.42,
-   "avg_ev": 0.0262,
+   "expected_pct": 0.4995,
+   "units": 3.32,
+   "roi": 1.66,
+   "avg_ev": 0.0503,
    "clv_n": 1,
    "beat_close_pct": 0.0,
    "avg_clv": -0.1572
@@ -88,15 +88,15 @@
    "avg_clv": -0.0039
   },
   "h2h": {
-   "n": 5,
-   "w": 3,
+   "n": 6,
+   "w": 4,
    "l": 2,
    "p": 0,
-   "win_pct": 0.6,
-   "expected_pct": 0.4779,
-   "units": 0.99,
-   "roi": 0.198,
-   "avg_ev": 0.0372,
+   "win_pct": 0.6667,
+   "expected_pct": 0.4442,
+   "units": 3.89,
+   "roi": 0.6483,
+   "avg_ev": 0.0434,
    "clv_n": 5,
    "beat_close_pct": 0.4,
    "avg_clv": -0.0303
@@ -130,73 +130,23 @@
    "clv_n": 2,
    "beat_close_pct": 1.0,
    "avg_clv": 0.0539
+  },
+  "6%+": {
+   "n": 1,
+   "w": 1,
+   "l": 0,
+   "p": 0,
+   "win_pct": 1.0,
+   "expected_pct": 0.2755,
+   "units": 2.9,
+   "roi": 2.9,
+   "avg_ev": 0.0744,
+   "clv_n": 0,
+   "beat_close_pct": null,
+   "avg_clv": null
   }
  },
  "pending": [
-  {
-   "id": "ce2e98943ea5c6540da03670737b9fd1|h2h|Washington Wizards",
-   "sport": "nba",
-   "home": "Washington Wizards",
-   "away": "New York Knicks",
-   "commence": "2026-12-19T00:10:00Z",
-   "market": "h2h",
-   "side": "Washington Wizards",
-   "point": null,
-   "book": "espnbet",
-   "price": 290,
-   "fair_p": 0.2755,
-   "fair_odds": 263,
-   "ev": 0.0744,
-   "n_books": 9,
-   "sharps": [
-    "betonlineag",
-    "lowvig",
-    "pinnacle"
-   ],
-   "flagged_at": "2026-12-18T22:51:18Z",
-   "last_ev": 0.0744,
-   "status": "closed",
-   "result": null,
-   "units": null,
-   "final": null,
-   "close": {
-    "pulled_at": "2026-12-18T22:51:18Z",
-    "mins_before": 78,
-    "later": false,
-    "point": null,
-    "fair_p": 0.2717,
-    "fair_odds": 268,
-    "clv_ev": 0.0594,
-    "beat": true
-   },
-   "others": [
-    [
-     "betrivers",
-     290
-    ],
-    [
-     "fanduel",
-     280
-    ],
-    [
-     "hardrockbet",
-     260
-    ],
-    [
-     "bovada",
-     255
-    ],
-    [
-     "betmgm",
-     240
-    ],
-    [
-     "pinnacle",
-     223
-    ]
-   ],
-   "book_name": "theScore Bet"
-  },
   {
    "id": "171aba127aaad3dcbe32a02fc194eb32|spreads|Philadelphia Eagles",
    "sport": "nfl",
@@ -349,6 +299,70 @@
   }
  ],
  "recent": [
+  {
+   "id": "ce2e98943ea5c6540da03670737b9fd1|h2h|Washington Wizards",
+   "sport": "nba",
+   "home": "Washington Wizards",
+   "away": "New York Knicks",
+   "commence": "2026-12-19T00:10:00Z",
+   "market": "h2h",
+   "side": "Washington Wizards",
+   "point": null,
+   "book": "espnbet",
+   "price": 290,
+   "fair_p": 0.2755,
+   "fair_odds": 263,
+   "ev": 0.0744,
+   "n_books": 9,
+   "sharps": [
+    "betonlineag",
+    "lowvig",
+    "pinnacle"
+   ],
+   "flagged_at": "2026-12-18T22:51:18Z",
+   "last_ev": 0.0744,
+   "status": "graded",
+   "result": "W",
+   "units": 2.9,
+   "final": "New York Knicks 105 @ Washington Wizards 108",
+   "close": {
+    "pulled_at": "2026-12-18T22:51:18Z",
+    "mins_before": 78,
+    "later": false,
+    "point": null,
+    "fair_p": 0.2717,
+    "fair_odds": 268,
+    "clv_ev": 0.0594,
+    "beat": true
+   },
+   "others": [
+    [
+     "betrivers",
+     290
+    ],
+    [
+     "fanduel",
+     280
+    ],
+    [
+     "hardrockbet",
+     260
+    ],
+    [
+     "bovada",
+     255
+    ],
+    [
+     "betmgm",
+     240
+    ],
+    [
+     "pinnacle",
+     223
+    ]
+   ],
+   "book_name": "theScore Bet"
+  },
   {
    "id": "e3f669dd03b3990212177a5202480869|h2h|Seattle Kraken",
    "sport": "nhl",

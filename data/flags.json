@@ -780,7 +780,7 @@
    "last_seen": "2026-12-18T22:51:18Z",
    "last_ev": 0.0744,
    "peak_ev": 0.0744,
-   "status": "closed",
+   "status": "graded",
    "close": {
     "pulled_at": "2026-12-18T22:51:18Z",
     "mins_before": 78,
@@ -790,7 +790,10 @@
     "fair_odds": 268,
     "clv_ev": 0.0594,
     "beat": true
-   }
+   },
+   "result": "W",
+   "units": 2.9,
+   "final": "New York Knicks 105 @ Washington Wizards 108"
   }
  ]
 }
