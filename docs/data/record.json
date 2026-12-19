@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:30:55Z",
+ "generated": "2026-12-19T22:15:05Z",
  "overall": {
   "n": 11,
   "w": 7,
@@ -168,11 +168,17 @@
    ],
    "flagged_at": "2026-12-09T21:15:00Z",
    "last_ev": -0.0377,
-   "status": "open",
+   "status": "closed",
    "result": null,
    "units": null,
    "final": null,
-   "close": null,
+   "close": {
+    "pulled_at": "2026-12-18T22:51:17Z",
+    "mins_before": 1388,
+    "later": true,
+    "point": 11.25,
+    "beat": false
+   },
    "others": [
     [
      "lowvig",
@@ -211,11 +217,20 @@
    ],
    "flagged_at": "2026-12-16T21:48:17Z",
    "last_ev": -0.031,
-   "status": "open",
+   "status": "closed",
    "result": null,
    "units": null,
    "final": null,
-   "close": null,
+   "close": {
+    "pulled_at": "2026-12-18T22:51:17Z",
+    "mins_before": 1388,
+    "later": true,
+    "point": null,
+    "fair_p": 0.1428,
+    "fair_odds": 601,
+    "clv_ev": 0.0135,
+    "beat": true
+   },
    "others": [
     [
      "betrivers",
@@ -263,7 +278,7 @@
     "pinnacle"
    ],
    "flagged_at": "2026-12-15T05:16:59Z",
-   "last_ev": -0.0416,
+   "last_ev": -0.049,
    "status": "open",
    "result": null,
    "units": null,

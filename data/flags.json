@@ -623,7 +623,14 @@
    "last_seen": "2026-12-12T11:11:59Z",
    "last_ev": -0.0377,
    "peak_ev": 0.0259,
-   "status": "open"
+   "status": "closed",
+   "close": {
+    "pulled_at": "2026-12-18T22:51:17Z",
+    "mins_before": 1388,
+    "later": true,
+    "point": 11.25,
+    "beat": false
+   }
   },
   {
    "market": "h2h",
@@ -671,8 +678,8 @@
    "away": "Jacksonville Jaguars",
    "commence": "2026-12-20T18:00:00Z",
    "flagged_at": "2026-12-15T05:16:59Z",
-   "last_seen": "2026-12-18T22:51:17Z",
-   "last_ev": -0.0416,
+   "last_seen": "2026-12-19T22:15:05Z",
+   "last_ev": -0.049,
    "peak_ev": 0.1048,
    "status": "open"
   },
@@ -727,7 +734,17 @@
    "last_seen": "2026-12-18T22:51:17Z",
    "last_ev": -0.031,
    "peak_ev": 0.0527,
-   "status": "open"
+   "status": "closed",
+   "close": {
+    "pulled_at": "2026-12-18T22:51:17Z",
+    "mins_before": 1388,
+    "later": true,
+    "point": null,
+    "fair_p": 0.1428,
+    "fair_odds": 601,
+    "clv_ev": 0.0135,
+    "beat": true
+   }
   },
   {
    "market": "h2h",
