@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:51:18Z",
+ "generated": "2026-12-19T02:16:25Z",
  "overall": {
   "n": 10,
   "w": 6,
@@ -155,11 +155,20 @@
    ],
    "flagged_at": "2026-12-18T22:51:18Z",
    "last_ev": 0.0744,
-   "status": "open",
+   "status": "closed",
    "result": null,
    "units": null,
    "final": null,
-   "close": null,
+   "close": {
+    "pulled_at": "2026-12-18T22:51:18Z",
+    "mins_before": 78,
+    "later": false,
+    "point": null,
+    "fair_p": 0.2717,
+    "fair_odds": 268,
+    "clv_ev": 0.0594,
+    "beat": true
+   },
    "others": [
     [
      "betrivers",

@@ -780,7 +780,17 @@
    "last_seen": "2026-12-18T22:51:18Z",
    "last_ev": 0.0744,
    "peak_ev": 0.0744,
-   "status": "open"
+   "status": "closed",
+   "close": {
+    "pulled_at": "2026-12-18T22:51:18Z",
+    "mins_before": 78,
+    "later": false,
+    "point": null,
+    "fair_p": 0.2717,
+    "fair_odds": 268,
+    "clv_ev": 0.0594,
+    "beat": true
+   }
   }
  ]
 }
