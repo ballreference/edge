@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T13:28:42Z",
+ "generated": "2026-12-20T18:32:33Z",
  "credits": {
-  "remaining": 221,
-  "used": 279
+  "remaining": 200,
+  "used": 300
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,18 +27,18 @@
  ],
  "errors": [],
  "log": [
-  "12-18 17:51 nfl: routine pull, 31 games, 0 new flag(s), 249 credits left",
-  "12-18 17:51 nba: close pull, 12 games, 1 new flag(s), 246 credits left",
-  "12-18 17:51 nhl: close pull, 16 games, 0 new flag(s), 243 credits left",
-  "12-18 21:16 nba: 1 closing line(s) recorded, 0 graded",
-  "12-19 03:00 nba: 0 closing line(s) recorded, 1 graded",
   "12-19 09:16 nhl: close pull, 9 games, 0 new flag(s), 238 credits left",
   "12-19 09:16 nfl: props for 2 game(s), 6 credits (93/180 this month)",
   "12-19 17:15 nfl: routine pull, 31 games, 0 new flag(s), 229 credits left",
   "12-19 17:15 nfl: 2 closing line(s) recorded, 0 graded",
   "12-19 17:15 nba: close pull, 4 games, 0 new flag(s), 226 credits left",
   "12-19 20:03 nfl: close pull, 29 games, 0 new flag(s), 223 credits left",
-  "12-20 01:31 nfl: 0 closing line(s) recorded, 2 graded"
+  "12-20 01:31 nfl: 0 closing line(s) recorded, 2 graded",
+  "12-20 13:32 nfl: close pull, 13 games, 0 new flag(s), 218 credits left",
+  "12-20 13:32 nfl: 1 closing line(s) recorded, 0 graded",
+  "12-20 13:32 nba: close pull, 10 games, 0 new flag(s), 215 credits left",
+  "12-20 13:32 nhl: routine pull, 13 games, 0 new flag(s), 212 credits left",
+  "12-20 13:32 nfl: props for 4 game(s), 12 credits (105/180 this month)"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,15 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-20T01:03:46Z",
-   "games": 27,
+   "last_pull": "2026-12-20T18:32:31Z",
+   "games": 5,
    "flags": [],
    "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-19T22:15:05Z",
-   "games": 0,
+   "last_pull": "2026-12-20T18:32:32Z",
+   "games": 10,
    "flags": [],
    "watch": []
   },
@@ -80,8 +80,8 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-19T14:16:23Z",
-   "games": 0,
+   "last_pull": "2026-12-20T18:32:32Z",
+   "games": 12,
    "flags": [],
    "watch": []
   }

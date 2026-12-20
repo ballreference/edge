@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:28:42Z",
+ "generated": "2026-12-20T18:32:33Z",
  "overall": {
   "n": 13,
   "w": 7,
@@ -167,11 +167,20 @@
    ],
    "flagged_at": "2026-12-15T05:16:59Z",
    "last_ev": -0.0441,
-   "status": "open",
+   "status": "closed",
    "result": null,
    "units": null,
    "final": null,
-   "close": null,
+   "close": {
+    "pulled_at": "2026-12-20T01:03:46Z",
+    "mins_before": 1016,
+    "later": true,
+    "point": null,
+    "fair_p": 0.3458,
+    "fair_odds": 189,
+    "clv_ev": -0.2877,
+    "beat": false
+   },
    "others": [
     [
      "espnbet",

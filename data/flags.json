@@ -684,7 +684,17 @@
    "last_seen": "2026-12-20T01:03:46Z",
    "last_ev": -0.0441,
    "peak_ev": 0.1048,
-   "status": "open"
+   "status": "closed",
+   "close": {
+    "pulled_at": "2026-12-20T01:03:46Z",
+    "mins_before": 1016,
+    "later": true,
+    "point": null,
+    "fair_p": 0.3458,
+    "fair_odds": 189,
+    "clv_ev": -0.2877,
+    "beat": false
+   }
   },
   {
    "market": "h2h",
