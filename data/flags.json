@@ -623,14 +623,17 @@
    "last_seen": "2026-12-12T11:11:59Z",
    "last_ev": -0.0377,
    "peak_ev": 0.0259,
-   "status": "closed",
+   "status": "graded",
    "close": {
     "pulled_at": "2026-12-18T22:51:17Z",
     "mins_before": 1388,
     "later": true,
     "point": 11.25,
     "beat": false
-   }
+   },
+   "result": "L",
+   "units": -1.0,
+   "final": "Seattle Seahawks 25 @ Philadelphia Eagles 17"
   },
   {
    "market": "h2h",
@@ -734,7 +737,7 @@
    "last_seen": "2026-12-18T22:51:17Z",
    "last_ev": -0.031,
    "peak_ev": 0.0527,
-   "status": "closed",
+   "status": "graded",
    "close": {
     "pulled_at": "2026-12-18T22:51:17Z",
     "mins_before": 1388,
@@ -744,7 +747,10 @@
     "fair_odds": 601,
     "clv_ev": 0.0135,
     "beat": true
-   }
+   },
+   "result": "L",
+   "units": -1.0,
+   "final": "Seattle Seahawks 25 @ Philadelphia Eagles 17"
   },
   {
    "market": "h2h",

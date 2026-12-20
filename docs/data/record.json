@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-20T01:03:47Z",
+ "generated": "2026-12-20T06:31:08Z",
  "overall": {
-  "n": 11,
+  "n": 13,
   "w": 7,
-  "l": 4,
+  "l": 6,
   "p": 0,
-  "win_pct": 0.6364,
-  "expected_pct": 0.5049,
-  "units": 4.54,
-  "roi": 0.4127,
-  "avg_ev": 0.0386,
-  "clv_n": 9,
-  "beat_close_pct": 0.4444,
-  "avg_clv": -0.0215
+  "win_pct": 0.5385,
+  "expected_pct": 0.4781,
+  "units": 2.54,
+  "roi": 0.1954,
+  "avg_ev": 0.0387,
+  "clv_n": 11,
+  "beat_close_pct": 0.4545,
+  "avg_clv": -0.0176
  },
  "by_sport": {
   "NFL": {
-   "n": 4,
+   "n": 6,
    "w": 3,
-   "l": 1,
+   "l": 3,
    "p": 0,
-   "win_pct": 0.75,
-   "expected_pct": 0.4975,
-   "units": 2.57,
-   "roi": 0.6425,
-   "avg_ev": 0.0427,
-   "clv_n": 4,
-   "beat_close_pct": 1.0,
-   "avg_clv": 0.0818
+   "win_pct": 0.5,
+   "expected_pct": 0.4419,
+   "units": 0.57,
+   "roi": 0.095,
+   "avg_ev": 0.0416,
+   "clv_n": 6,
+   "beat_close_pct": 0.8333,
+   "avg_clv": 0.0647
   },
   "NBA": {
    "n": 2,
@@ -60,17 +60,17 @@
  },
  "by_market": {
   "spreads": {
-   "n": 4,
+   "n": 5,
    "w": 2,
-   "l": 2,
+   "l": 3,
    "p": 0,
-   "win_pct": 0.5,
-   "expected_pct": 0.594,
-   "units": -0.35,
-   "roi": -0.0875,
-   "avg_ev": 0.0344,
-   "clv_n": 3,
-   "beat_close_pct": 0.6667,
+   "win_pct": 0.4,
+   "expected_pct": 0.5778,
+   "units": -1.35,
+   "roi": -0.27,
+   "avg_ev": 0.0327,
+   "clv_n": 4,
+   "beat_close_pct": 0.5,
    "avg_clv": -0.0083
   },
   "totals": {
@@ -88,48 +88,48 @@
    "avg_clv": -0.0039
   },
   "h2h": {
-   "n": 6,
+   "n": 7,
    "w": 4,
-   "l": 2,
+   "l": 3,
    "p": 0,
-   "win_pct": 0.6667,
-   "expected_pct": 0.4442,
-   "units": 3.89,
-   "roi": 0.6483,
-   "avg_ev": 0.0434,
-   "clv_n": 5,
-   "beat_close_pct": 0.4,
-   "avg_clv": -0.0303
+   "win_pct": 0.5714,
+   "expected_pct": 0.4019,
+   "units": 2.89,
+   "roi": 0.4129,
+   "avg_ev": 0.0447,
+   "clv_n": 6,
+   "beat_close_pct": 0.5,
+   "avg_clv": -0.023
   }
  },
  "by_ev": {
   "2.5\u20134%": {
-   "n": 8,
+   "n": 9,
    "w": 4,
-   "l": 4,
+   "l": 5,
    "p": 0,
-   "win_pct": 0.5,
-   "expected_pct": 0.546,
-   "units": -1.06,
-   "roi": -0.1325,
-   "avg_ev": 0.0317,
-   "clv_n": 7,
-   "beat_close_pct": 0.2857,
+   "win_pct": 0.4444,
+   "expected_pct": 0.5423,
+   "units": -2.06,
+   "roi": -0.2289,
+   "avg_ev": 0.0311,
+   "clv_n": 8,
+   "beat_close_pct": 0.25,
    "avg_clv": -0.0466
   },
   "4\u20136%": {
-   "n": 2,
+   "n": 3,
    "w": 2,
-   "l": 0,
+   "l": 1,
    "p": 0,
-   "win_pct": 1.0,
-   "expected_pct": 0.4556,
-   "units": 2.7,
-   "roi": 1.35,
-   "avg_ev": 0.048,
-   "clv_n": 2,
+   "win_pct": 0.6667,
+   "expected_pct": 0.3532,
+   "units": 1.7,
+   "roi": 0.5667,
+   "avg_ev": 0.0496,
+   "clv_n": 3,
    "beat_close_pct": 1.0,
-   "avg_clv": 0.0539
+   "avg_clv": 0.0404
   },
   "6%+": {
    "n": 1,
@@ -147,118 +147,6 @@
   }
  },
  "pending": [
-  {
-   "id": "171aba127aaad3dcbe32a02fc194eb32|spreads|Philadelphia Eagles",
-   "sport": "nfl",
-   "home": "Philadelphia Eagles",
-   "away": "Seattle Seahawks",
-   "commence": "2026-12-19T22:00:00Z",
-   "market": "spreads",
-   "side": "Philadelphia Eagles",
-   "point": 7.5,
-   "book": "fanduel",
-   "price": 100,
-   "fair_p": 0.5129,
-   "fair_odds": -105,
-   "ev": 0.0259,
-   "n_books": 3,
-   "sharps": [
-    "betonlineag",
-    "lowvig"
-   ],
-   "flagged_at": "2026-12-09T21:15:00Z",
-   "last_ev": -0.0377,
-   "status": "closed",
-   "result": null,
-   "units": null,
-   "final": null,
-   "close": {
-    "pulled_at": "2026-12-18T22:51:17Z",
-    "mins_before": 1388,
-    "later": true,
-    "point": 11.25,
-    "beat": false
-   },
-   "others": [
-    [
-     "lowvig",
-     -110
-    ],
-    [
-     "betonlineag",
-     -115
-    ],
-    [
-     "draftkings",
-     -117
-    ]
-   ],
-   "book_name": "FanDuel"
-  },
-  {
-   "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|Philadelphia Eagles",
-   "sport": "nfl",
-   "home": "Philadelphia Eagles",
-   "away": "Seattle Seahawks",
-   "commence": "2026-12-19T22:00:00Z",
-   "market": "h2h",
-   "side": "Philadelphia Eagles",
-   "point": null,
-   "book": "fanduel",
-   "price": 610,
-   "fair_p": 0.1483,
-   "fair_odds": 574,
-   "ev": 0.0527,
-   "n_books": 9,
-   "sharps": [
-    "betonlineag",
-    "lowvig",
-    "pinnacle"
-   ],
-   "flagged_at": "2026-12-16T21:48:17Z",
-   "last_ev": -0.031,
-   "status": "closed",
-   "result": null,
-   "units": null,
-   "final": null,
-   "close": {
-    "pulled_at": "2026-12-18T22:51:17Z",
-    "mins_before": 1388,
-    "later": true,
-    "point": null,
-    "fair_p": 0.1428,
-    "fair_odds": 601,
-    "clv_ev": 0.0135,
-    "beat": true
-   },
-   "others": [
-    [
-     "betrivers",
-     500
-    ],
-    [
-     "betmgm",
-     500
-    ],
-    [
-     "hardrockbet",
-     500
-    ],
-    [
-     "espnbet",
-     475
-    ],
-    [
-     "draftkings",
-     466
-    ],
-    [
-     "bovada",
-     450
-    ]
-   ],
-   "book_name": "FanDuel"
-  },
   {
    "id": "29211b6e78461220a2833184233f70e5|h2h|Jacksonville Jaguars",
    "sport": "nfl",
@@ -314,6 +202,118 @@
   }
  ],
  "recent": [
+  {
+   "id": "171aba127aaad3dcbe32a02fc194eb32|spreads|Philadelphia Eagles",
+   "sport": "nfl",
+   "home": "Philadelphia Eagles",
+   "away": "Seattle Seahawks",
+   "commence": "2026-12-19T22:00:00Z",
+   "market": "spreads",
+   "side": "Philadelphia Eagles",
+   "point": 7.5,
+   "book": "fanduel",
+   "price": 100,
+   "fair_p": 0.5129,
+   "fair_odds": -105,
+   "ev": 0.0259,
+   "n_books": 3,
+   "sharps": [
+    "betonlineag",
+    "lowvig"
+   ],
+   "flagged_at": "2026-12-09T21:15:00Z",
+   "last_ev": -0.0377,
+   "status": "graded",
+   "result": "L",
+   "units": -1.0,
+   "final": "Seattle Seahawks 25 @ Philadelphia Eagles 17",
+   "close": {
+    "pulled_at": "2026-12-18T22:51:17Z",
+    "mins_before": 1388,
+    "later": true,
+    "point": 11.25,
+    "beat": false
+   },
+   "others": [
+    [
+     "lowvig",
+     -110
+    ],
+    [
+     "betonlineag",
+     -115
+    ],
+    [
+     "draftkings",
+     -117
+    ]
+   ],
+   "book_name": "FanDuel"
+  },
+  {
+   "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|Philadelphia Eagles",
+   "sport": "nfl",
+   "home": "Philadelphia Eagles",
+   "away": "Seattle Seahawks",
+   "commence": "2026-12-19T22:00:00Z",
+   "market": "h2h",
+   "side": "Philadelphia Eagles",
+   "point": null,
+   "book": "fanduel",
+   "price": 610,
+   "fair_p": 0.1483,
+   "fair_odds": 574,
+   "ev": 0.0527,
+   "n_books": 9,
+   "sharps": [
+    "betonlineag",
+    "lowvig",
+    "pinnacle"
+   ],
+   "flagged_at": "2026-12-16T21:48:17Z",
+   "last_ev": -0.031,
+   "status": "graded",
+   "result": "L",
+   "units": -1.0,
+   "final": "Seattle Seahawks 25 @ Philadelphia Eagles 17",
+   "close": {
+    "pulled_at": "2026-12-18T22:51:17Z",
+    "mins_before": 1388,
+    "later": true,
+    "point": null,
+    "fair_p": 0.1428,
+    "fair_odds": 601,
+    "clv_ev": 0.0135,
+    "beat": true
+   },
+   "others": [
+    [
+     "betrivers",
+     500
+    ],
+    [
+     "betmgm",
+     500
+    ],
+    [
+     "hardrockbet",
+     500
+    ],
+    [
+     "espnbet",
+     475
+    ],
+    [
+     "draftkings",
+     466
+    ],
+    [
+     "bovada",
+     450
+    ]
+   ],
+   "book_name": "FanDuel"
+  },
   {
    "id": "ce2e98943ea5c6540da03670737b9fd1|h2h|Washington Wizards",
    "sport": "nba",
