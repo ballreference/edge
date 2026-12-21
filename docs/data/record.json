@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-20T22:30:20Z",
+ "generated": "2026-12-21T02:16:12Z",
  "overall": {
-  "n": 13,
-  "w": 7,
+  "n": 14,
+  "w": 8,
   "l": 6,
   "p": 0,
-  "win_pct": 0.5385,
-  "expected_pct": 0.4781,
-  "units": 2.54,
-  "roi": 0.1954,
-  "avg_ev": 0.0387,
-  "clv_n": 11,
-  "beat_close_pct": 0.4545,
-  "avg_clv": -0.0176
+  "win_pct": 0.5714,
+  "expected_pct": 0.4823,
+  "units": 3.6,
+  "roi": 0.2571,
+  "avg_ev": 0.0434,
+  "clv_n": 12,
+  "beat_close_pct": 0.4167,
+  "avg_clv": -0.0446
  },
  "by_sport": {
   "NFL": {
-   "n": 6,
-   "w": 3,
+   "n": 7,
+   "w": 4,
    "l": 3,
    "p": 0,
-   "win_pct": 0.5,
-   "expected_pct": 0.4419,
-   "units": 0.57,
-   "roi": 0.095,
-   "avg_ev": 0.0416,
-   "clv_n": 6,
-   "beat_close_pct": 0.8333,
-   "avg_clv": 0.0647
+   "win_pct": 0.5714,
+   "expected_pct": 0.4554,
+   "units": 1.63,
+   "roi": 0.2329,
+   "avg_ev": 0.0506,
+   "clv_n": 7,
+   "beat_close_pct": 0.7143,
+   "avg_clv": -0.0058
   },
   "NBA": {
    "n": 2,
@@ -88,18 +88,18 @@
    "avg_clv": -0.0039
   },
   "h2h": {
-   "n": 7,
-   "w": 4,
+   "n": 8,
+   "w": 5,
    "l": 3,
    "p": 0,
-   "win_pct": 0.5714,
-   "expected_pct": 0.4019,
-   "units": 2.89,
-   "roi": 0.4129,
-   "avg_ev": 0.0447,
-   "clv_n": 6,
-   "beat_close_pct": 0.5,
-   "avg_clv": -0.023
+   "win_pct": 0.625,
+   "expected_pct": 0.4187,
+   "units": 3.95,
+   "roi": 0.4938,
+   "avg_ev": 0.0522,
+   "clv_n": 7,
+   "beat_close_pct": 0.4286,
+   "avg_clv": -0.0608
   }
  },
  "by_ev": {
@@ -132,21 +132,22 @@
    "avg_clv": 0.0404
   },
   "6%+": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "l": 0,
    "p": 0,
    "win_pct": 1.0,
-   "expected_pct": 0.2755,
-   "units": 2.9,
-   "roi": 2.9,
-   "avg_ev": 0.0744,
-   "clv_n": 0,
-   "beat_close_pct": null,
-   "avg_clv": null
+   "expected_pct": 0.4059,
+   "units": 3.96,
+   "roi": 1.98,
+   "avg_ev": 0.0896,
+   "clv_n": 1,
+   "beat_close_pct": 0.0,
+   "avg_clv": -0.2877
   }
  },
- "pending": [
+ "pending": [],
+ "recent": [
   {
    "id": "29211b6e78461220a2833184233f70e5|h2h|Jacksonville Jaguars",
    "sport": "nfl",
@@ -167,10 +168,10 @@
    ],
    "flagged_at": "2026-12-15T05:16:59Z",
    "last_ev": -0.0441,
-   "status": "closed",
-   "result": null,
-   "units": null,
-   "final": null,
+   "status": "graded",
+   "result": "W",
+   "units": 1.06,
+   "final": "Jacksonville Jaguars 16 @ Houston Texans 10",
    "close": {
     "pulled_at": "2026-12-20T01:03:46Z",
     "mins_before": 1016,
@@ -208,9 +209,7 @@
     ]
    ],
    "book_name": "FanDuel"
-  }
- ],
- "recent": [
+  },
   {
    "id": "171aba127aaad3dcbe32a02fc194eb32|spreads|Philadelphia Eagles",
    "sport": "nfl",

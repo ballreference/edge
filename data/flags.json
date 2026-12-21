@@ -684,7 +684,7 @@
    "last_seen": "2026-12-20T01:03:46Z",
    "last_ev": -0.0441,
    "peak_ev": 0.1048,
-   "status": "closed",
+   "status": "graded",
    "close": {
     "pulled_at": "2026-12-20T01:03:46Z",
     "mins_before": 1016,
@@ -694,7 +694,10 @@
     "fair_odds": 189,
     "clv_ev": -0.2877,
     "beat": false
-   }
+   },
+   "result": "W",
+   "units": 1.06,
+   "final": "Jacksonville Jaguars 16 @ Houston Texans 10"
   },
   {
    "market": "h2h",
