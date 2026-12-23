@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T17:25:15Z",
+ "generated": "2026-12-23T23:09:03Z",
  "credits": {
-  "remaining": 162,
-  "used": 338
+  "remaining": 159,
+  "used": 341
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,7 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-20 17:30 nhl: close pull, 12 games, 0 new flag(s), 194 credits left",
   "12-20 21:16 nfl: 0 closing line(s) recorded, 1 graded",
   "12-21 14:08 nfl: routine pull, 17 games, 0 new flag(s), 189 credits left",
   "12-21 14:08 nba: routine pull, 10 games, 0 new flag(s), 186 credits left",
@@ -38,7 +37,8 @@
   "12-22 11:54 nfl: routine pull, 16 games, 0 new flag(s), 171 credits left",
   "12-22 17:05 nba: close pull, 10 games, 0 new flag(s), 168 credits left",
   "12-22 17:05 nhl: close pull, 11 games, 0 new flag(s), 165 credits left",
-  "12-23 12:25 nfl: routine pull, 32 games, 0 new flag(s), 162 credits left"
+  "12-23 12:25 nfl: routine pull, 32 games, 0 new flag(s), 162 credits left",
+  "12-23 18:09 nba: close pull, 20 games, 0 new flag(s), 159 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -112,10 +112,56 @@
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-22T22:05:54Z",
-   "games": 7,
+   "last_pull": "2026-12-23T23:09:03Z",
+   "games": 20,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "h2h",
+     "side": "Cleveland Cavaliers",
+     "point": null,
+     "book": "betmgm",
+     "price": -350,
+     "fair_p": 0.7888,
+     "fair_odds": -373,
+     "ev": 0.0141,
+     "n_books": 9,
+     "sharps": [
+      "betonlineag",
+      "lowvig",
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "pinnacle",
+       -379
+      ],
+      [
+       "fanduel",
+       -390
+      ],
+      [
+       "bovada",
+       -390
+      ],
+      [
+       "hardrockbet",
+       -400
+      ],
+      [
+       "lowvig",
+       -420
+      ],
+      [
+       "betonlineag",
+       -425
+      ]
+     ],
+     "home": "Washington Wizards",
+     "away": "Cleveland Cavaliers",
+     "commence": "2026-12-24T00:10:00Z"
+    }
+   ]
   },
   "mlb": {
    "label": "MLB",
