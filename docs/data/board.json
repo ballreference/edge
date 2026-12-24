@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T23:09:03Z",
+ "generated": "2026-12-24T03:24:07Z",
  "credits": {
   "remaining": 159,
   "used": 341
@@ -113,55 +113,9 @@
   "nba": {
    "label": "NBA",
    "last_pull": "2026-12-23T23:09:03Z",
-   "games": 20,
+   "games": 6,
    "flags": [],
-   "watch": [
-    {
-     "market": "h2h",
-     "side": "Cleveland Cavaliers",
-     "point": null,
-     "book": "betmgm",
-     "price": -350,
-     "fair_p": 0.7888,
-     "fair_odds": -373,
-     "ev": 0.0141,
-     "n_books": 9,
-     "sharps": [
-      "betonlineag",
-      "lowvig",
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "pinnacle",
-       -379
-      ],
-      [
-       "fanduel",
-       -390
-      ],
-      [
-       "bovada",
-       -390
-      ],
-      [
-       "hardrockbet",
-       -400
-      ],
-      [
-       "lowvig",
-       -420
-      ],
-      [
-       "betonlineag",
-       -425
-      ]
-     ],
-     "home": "Washington Wizards",
-     "away": "Cleveland Cavaliers",
-     "commence": "2026-12-24T00:10:00Z"
-    }
-   ]
+   "watch": []
   },
   "mlb": {
    "label": "MLB",
