@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T18:52:06Z",
+ "generated": "2026-12-24T23:32:31Z",
  "credits": {
-  "remaining": 153,
-  "used": 347
+  "remaining": 147,
+  "used": 353
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,8 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-21 14:08 nba: routine pull, 10 games, 0 new flag(s), 186 credits left",
-  "12-21 14:08 nhl: routine pull, 16 games, 0 new flag(s), 183 credits left",
   "12-21 14:08 nfl: props for 1 game(s), 3 credits (108/180 this month)",
   "12-21 20:32 nba: close pull, 10 games, 0 new flag(s), 177 credits left",
   "12-21 20:32 nhl: close pull, 15 games, 0 new flag(s), 174 credits left",
@@ -38,7 +36,9 @@
   "12-23 12:25 nfl: routine pull, 32 games, 0 new flag(s), 162 credits left",
   "12-23 18:09 nba: close pull, 20 games, 0 new flag(s), 159 credits left",
   "12-24 13:52 nfl: routine pull, 32 games, 0 new flag(s), 156 credits left",
-  "12-24 13:52 nfl: props for 1 game(s), 3 credits (111/180 this month)"
+  "12-24 13:52 nfl: props for 1 game(s), 3 credits (111/180 this month)",
+  "12-24 18:32 nfl: close pull, 32 games, 0 new flag(s), 150 credits left",
+  "12-24 18:32 nba: routine pull, 5 games, 0 new flag(s), 147 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,60 +59,14 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-24T18:52:04Z",
+   "last_pull": "2026-12-24T23:32:31Z",
    "games": 32,
    "flags": [],
-   "watch": [
-    {
-     "market": "h2h",
-     "side": "Baltimore Ravens",
-     "point": null,
-     "book": "draftkings",
-     "price": -149,
-     "fair_p": 0.609,
-     "fair_odds": -156,
-     "ev": 0.0177,
-     "n_books": 9,
-     "sharps": [
-      "lowvig",
-      "betonlineag",
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "fanduel",
-       -158
-      ],
-      [
-       "betmgm",
-       -160
-      ],
-      [
-       "espnbet",
-       -165
-      ],
-      [
-       "hardrockbet",
-       -165
-      ],
-      [
-       "lowvig",
-       -167
-      ],
-      [
-       "betonlineag",
-       -167
-      ]
-     ],
-     "home": "Baltimore Ravens",
-     "away": "Cleveland Browns",
-     "commence": "2026-12-27T18:00:00Z"
-    }
-   ]
+   "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-23T23:09:03Z",
+   "last_pull": "2026-12-24T23:32:31Z",
    "games": 5,
    "flags": [],
    "watch": []
