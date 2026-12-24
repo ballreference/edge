@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:24:07Z",
+ "generated": "2026-12-24T11:38:08Z",
  "credits": {
   "remaining": 159,
   "used": 341
@@ -113,7 +113,7 @@
   "nba": {
    "label": "NBA",
    "last_pull": "2026-12-23T23:09:03Z",
-   "games": 6,
+   "games": 5,
    "flags": [],
    "watch": []
   },
