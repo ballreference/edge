@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T11:38:08Z",
+ "generated": "2026-12-24T18:52:06Z",
  "credits": {
-  "remaining": 159,
-  "used": 341
+  "remaining": 153,
+  "used": 347
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,8 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-20 21:16 nfl: 0 closing line(s) recorded, 1 graded",
-  "12-21 14:08 nfl: routine pull, 17 games, 0 new flag(s), 189 credits left",
   "12-21 14:08 nba: routine pull, 10 games, 0 new flag(s), 186 credits left",
   "12-21 14:08 nhl: routine pull, 16 games, 0 new flag(s), 183 credits left",
   "12-21 14:08 nfl: props for 1 game(s), 3 credits (108/180 this month)",
@@ -38,7 +36,9 @@
   "12-22 17:05 nba: close pull, 10 games, 0 new flag(s), 168 credits left",
   "12-22 17:05 nhl: close pull, 11 games, 0 new flag(s), 165 credits left",
   "12-23 12:25 nfl: routine pull, 32 games, 0 new flag(s), 162 credits left",
-  "12-23 18:09 nba: close pull, 20 games, 0 new flag(s), 159 credits left"
+  "12-23 18:09 nba: close pull, 20 games, 0 new flag(s), 159 credits left",
+  "12-24 13:52 nfl: routine pull, 32 games, 0 new flag(s), 156 credits left",
+  "12-24 13:52 nfl: props for 1 game(s), 3 credits (111/180 this month)"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,53 +59,53 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-23T17:25:15Z",
+   "last_pull": "2026-12-24T18:52:04Z",
    "games": 32,
    "flags": [],
    "watch": [
     {
      "market": "h2h",
-     "side": "Los Angeles Chargers",
+     "side": "Baltimore Ravens",
      "point": null,
      "book": "draftkings",
-     "price": -199,
-     "fair_p": 0.6723,
-     "fair_odds": -205,
-     "ev": 0.0102,
+     "price": -149,
+     "fair_p": 0.609,
+     "fair_odds": -156,
+     "ev": 0.0177,
      "n_books": 9,
      "sharps": [
-      "betonlineag",
       "lowvig",
+      "betonlineag",
       "pinnacle"
      ],
      "others": [
       [
        "fanduel",
-       -210
-      ],
-      [
-       "hardrockbet",
-       -210
-      ],
-      [
-       "betrivers",
-       -215
+       -158
       ],
       [
        "betmgm",
-       -220
+       -160
       ],
       [
-       "pinnacle",
-       -223
+       "espnbet",
+       -165
+      ],
+      [
+       "hardrockbet",
+       -165
+      ],
+      [
+       "lowvig",
+       -167
       ],
       [
        "betonlineag",
-       -225
+       -167
       ]
      ],
-     "home": "Miami Dolphins",
-     "away": "Los Angeles Chargers",
+     "home": "Baltimore Ravens",
+     "away": "Cleveland Browns",
      "commence": "2026-12-27T18:00:00Z"
     }
    ]
