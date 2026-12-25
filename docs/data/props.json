@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:00:20Z",
+ "generated": "2026-12-25T19:55:30Z",
  "date": "2026-12-25",
  "pulled": {
   "NFL": "2026-12-25T14:00:19Z"
@@ -45,24 +45,6 @@
   },
   {
    "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Chris Brooks",
-   "prop": "rush yds",
-   "side": "Under",
-   "line": 6.5,
-   "book": "betmgm",
-   "price": -105,
-   "fair_p": 0.5115,
-   "fair_odds": -105,
-   "ev": -0.0013,
-   "n_books": 9,
-   "id": 1,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
    "game": "Buffalo Bills @ Denver Broncos",
    "event_id": "126f27c71e8130ef87de0d137e833d9b",
    "commence": "2026-12-25T21:30:00Z",
@@ -76,25 +58,7 @@
    "fair_odds": 101,
    "ev": -0.003,
    "n_books": 6,
-   "id": 2,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Kyle Monangai",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 6.5,
-   "book": "draftkings",
-   "price": -111,
-   "fair_p": 0.5233,
-   "fair_odds": -110,
-   "ev": -0.0053,
-   "n_books": 7,
-   "id": 3,
+   "id": 1,
    "suspect": false
   },
   {
@@ -112,7 +76,7 @@
    "fair_odds": -108,
    "ev": -0.0122,
    "n_books": 4,
-   "id": 4,
+   "id": 2,
    "suspect": false
   },
   {
@@ -130,7 +94,7 @@
    "fair_odds": -108,
    "ev": -0.0122,
    "n_books": 5,
-   "id": 5,
+   "id": 3,
    "suspect": false
   },
   {
@@ -148,7 +112,7 @@
    "fair_odds": -108,
    "ev": -0.0136,
    "n_books": 8,
-   "id": 6,
+   "id": 4,
    "suspect": false
   },
   {
@@ -166,7 +130,7 @@
    "fair_odds": -106,
    "ev": -0.0168,
    "n_books": 9,
-   "id": 7,
+   "id": 5,
    "suspect": false
   },
   {
@@ -184,7 +148,7 @@
    "fair_odds": -109,
    "ev": -0.0179,
    "n_books": 4,
-   "id": 8,
+   "id": 6,
    "suspect": false
   },
   {
@@ -202,7 +166,7 @@
    "fair_odds": 103,
    "ev": -0.0231,
    "n_books": 7,
-   "id": 9,
+   "id": 7,
    "suspect": false
   },
   {
@@ -220,7 +184,7 @@
    "fair_odds": 100,
    "ev": -0.026,
    "n_books": 3,
-   "id": 10,
+   "id": 8,
    "suspect": false
   },
   {
@@ -238,7 +202,7 @@
    "fair_odds": -106,
    "ev": -0.0273,
    "n_books": 4,
-   "id": 11,
+   "id": 9,
    "suspect": false
   },
   {
@@ -256,7 +220,7 @@
    "fair_odds": 101,
    "ev": -0.0282,
    "n_books": 4,
-   "id": 12,
+   "id": 10,
    "suspect": false
   },
   {
@@ -274,25 +238,7 @@
    "fair_odds": 101,
    "ev": -0.0286,
    "n_books": 7,
-   "id": 13,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Josh Jacobs",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 19.5,
-   "book": "espnbet",
-   "price": -105,
-   "fair_p": 0.4963,
-   "fair_odds": 102,
-   "ev": -0.0311,
-   "n_books": 4,
-   "id": 14,
+   "id": 11,
    "suspect": false
   },
   {
@@ -310,43 +256,7 @@
    "fair_odds": 101,
    "ev": -0.0326,
    "n_books": 8,
-   "id": 15,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Jonnu Smith",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 16.5,
-   "book": "fanduel",
-   "price": -113,
-   "fair_p": 0.513,
-   "fair_odds": -105,
-   "ev": -0.033,
-   "n_books": 3,
-   "id": 16,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Jordan Love",
-   "prop": "rush yds",
-   "side": "Over",
-   "line": 5.5,
-   "book": "betmgm",
-   "price": -110,
-   "fair_p": 0.5062,
-   "fair_odds": -102,
-   "ev": -0.0337,
-   "n_books": 5,
-   "id": 17,
+   "id": 12,
    "suspect": false
   },
   {
@@ -364,7 +274,7 @@
    "fair_odds": -103,
    "ev": -0.0339,
    "n_books": 4,
-   "id": 18,
+   "id": 13,
    "suspect": false
   },
   {
@@ -382,7 +292,7 @@
    "fair_odds": 102,
    "ev": -0.0347,
    "n_books": 3,
-   "id": 19,
+   "id": 14,
    "suspect": false
   },
   {
@@ -400,7 +310,7 @@
    "fair_odds": -106,
    "ev": -0.0364,
    "n_books": 4,
-   "id": 20,
+   "id": 15,
    "suspect": false
   },
   {
@@ -418,7 +328,7 @@
    "fair_odds": -102,
    "ev": -0.0367,
    "n_books": 5,
-   "id": 21,
+   "id": 16,
    "suspect": false
   },
   {
@@ -436,7 +346,7 @@
    "fair_odds": -102,
    "ev": -0.0371,
    "n_books": 6,
-   "id": 22,
+   "id": 17,
    "suspect": false
   },
   {
@@ -454,25 +364,7 @@
    "fair_odds": -109,
    "ev": -0.0381,
    "n_books": 6,
-   "id": 23,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Josh Jacobs",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 18.5,
-   "book": "fanduel",
-   "price": -113,
-   "fair_p": 0.5102,
-   "fair_odds": -104,
-   "ev": -0.0382,
-   "n_books": 3,
-   "id": 24,
+   "id": 18,
    "suspect": false
   },
   {
@@ -490,7 +382,7 @@
    "fair_odds": -104,
    "ev": -0.0386,
    "n_books": 3,
-   "id": 25,
+   "id": 19,
    "suspect": false
   },
   {
@@ -508,7 +400,7 @@
    "fair_odds": -102,
    "ev": -0.0389,
    "n_books": 5,
-   "id": 26,
+   "id": 20,
    "suspect": false
   },
   {
@@ -526,7 +418,7 @@
    "fair_odds": -103,
    "ev": -0.039,
    "n_books": 6,
-   "id": 27,
+   "id": 21,
    "suspect": false
   },
   {
@@ -544,25 +436,7 @@
    "fair_odds": 103,
    "ev": -0.0395,
    "n_books": 5,
-   "id": 28,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Savion Williams",
-   "prop": "rush yds",
-   "side": "Under",
-   "line": 5.5,
-   "book": "fanduel",
-   "price": -113,
-   "fair_p": 0.5089,
-   "fair_odds": -104,
-   "ev": -0.0408,
-   "n_books": 8,
-   "id": 29,
+   "id": 22,
    "suspect": false
   },
   {
@@ -580,25 +454,7 @@
    "fair_odds": -101,
    "ev": -0.0409,
    "n_books": 5,
-   "id": 30,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Jordan Love",
-   "prop": "pass yds",
-   "side": "Over",
-   "line": 264.5,
-   "book": "espnbet",
-   "price": -110,
-   "fair_p": 0.5021,
-   "fair_odds": -101,
-   "ev": -0.0414,
-   "n_books": 4,
-   "id": 31,
+   "id": 23,
    "suspect": false
   },
   {
@@ -616,7 +472,7 @@
    "fair_odds": -101,
    "ev": -0.0414,
    "n_books": 6,
-   "id": 32,
+   "id": 24,
    "suspect": false
   },
   {
@@ -634,43 +490,7 @@
    "fair_odds": 109,
    "ev": -0.0416,
    "n_books": 4,
-   "id": 33,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Colston Loveland",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 27.5,
-   "book": "draftkings",
-   "price": -110,
-   "fair_p": 0.502,
-   "fair_odds": -101,
-   "ev": -0.0417,
-   "n_books": 5,
-   "id": 34,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Sam Roush",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 7.5,
-   "book": "fanduel",
-   "price": -113,
-   "fair_p": 0.5081,
-   "fair_odds": -103,
-   "ev": -0.0422,
-   "n_books": 9,
-   "id": 35,
+   "id": 25,
    "suspect": false
   },
   {
@@ -688,7 +508,7 @@
    "fair_odds": 101,
    "ev": -0.0425,
    "n_books": 3,
-   "id": 36,
+   "id": 26,
    "suspect": false
   },
   {
@@ -706,7 +526,7 @@
    "fair_odds": -103,
    "ev": -0.0426,
    "n_books": 3,
-   "id": 37,
+   "id": 27,
    "suspect": false
   },
   {
@@ -724,7 +544,7 @@
    "fair_odds": 101,
    "ev": -0.0426,
    "n_books": 7,
-   "id": 38,
+   "id": 28,
    "suspect": false
   },
   {
@@ -742,7 +562,7 @@
    "fair_odds": -100,
    "ev": -0.0434,
    "n_books": 7,
-   "id": 39,
+   "id": 29,
    "suspect": false
   },
   {
@@ -760,25 +580,7 @@
    "fair_odds": -101,
    "ev": -0.0437,
    "n_books": 5,
-   "id": 40,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Kyle Monangai",
-   "prop": "rush yds",
-   "side": "Over",
-   "line": 47.5,
-   "book": "draftkings",
-   "price": -115,
-   "fair_p": 0.5113,
-   "fair_odds": -105,
-   "ev": -0.0442,
-   "n_books": 3,
-   "id": 41,
+   "id": 30,
    "suspect": false
   },
   {
@@ -796,7 +598,7 @@
    "fair_odds": -105,
    "ev": -0.0442,
    "n_books": 5,
-   "id": 42,
+   "id": 31,
    "suspect": false
   },
   {
@@ -814,25 +616,7 @@
    "fair_odds": -103,
    "ev": -0.0443,
    "n_books": 4,
-   "id": 43,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Matthew Golden",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 74.5,
-   "book": "espnbet",
-   "price": -110,
-   "fair_p": 0.5006,
-   "fair_odds": -100,
-   "ev": -0.0444,
-   "n_books": 3,
-   "id": 44,
+   "id": 32,
    "suspect": false
   },
   {
@@ -850,7 +634,7 @@
    "fair_odds": 115,
    "ev": -0.0446,
    "n_books": 4,
-   "id": 45,
+   "id": 33,
    "suspect": false
   },
   {
@@ -868,7 +652,7 @@
    "fair_odds": 101,
    "ev": -0.0449,
    "n_books": 5,
-   "id": 46,
+   "id": 34,
    "suspect": false
   },
   {
@@ -886,25 +670,7 @@
    "fair_odds": 114,
    "ev": -0.0452,
    "n_books": 6,
-   "id": 47,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Chris Brooks",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 11.5,
-   "book": "fanduel",
-   "price": -113,
-   "fair_p": 0.5064,
-   "fair_odds": -103,
-   "ev": -0.0454,
-   "n_books": 5,
-   "id": 48,
+   "id": 35,
    "suspect": false
   },
   {
@@ -922,25 +688,7 @@
    "fair_odds": -100,
    "ev": -0.0454,
    "n_books": 5,
-   "id": 49,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Matthew Golden",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 75.5,
-   "book": "draftkings",
-   "price": -110,
-   "fair_p": 0.5,
-   "fair_odds": -100,
-   "ev": -0.0455,
-   "n_books": 3,
-   "id": 50,
+   "id": 36,
    "suspect": false
   },
   {
@@ -958,7 +706,7 @@
    "fair_odds": -100,
    "ev": -0.0455,
    "n_books": 3,
-   "id": 51,
+   "id": 37,
    "suspect": false
   },
   {
@@ -976,7 +724,7 @@
    "fair_odds": -100,
    "ev": -0.0455,
    "n_books": 3,
-   "id": 52,
+   "id": 38,
    "suspect": false
   },
   {
@@ -994,43 +742,7 @@
    "fair_odds": -100,
    "ev": -0.0455,
    "n_books": 7,
-   "id": 53,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Kalif Raymond",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 22.5,
-   "book": "draftkings",
-   "price": -111,
-   "fair_p": 0.5019,
-   "fair_odds": -101,
-   "ev": -0.0459,
-   "n_books": 7,
-   "id": 54,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Zavion Thomas",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 6.5,
-   "book": "draftkings",
-   "price": -110,
-   "fair_p": 0.4996,
-   "fair_odds": 100,
-   "ev": -0.0461,
-   "n_books": 8,
-   "id": 55,
+   "id": 39,
    "suspect": false
   },
   {
@@ -1048,7 +760,7 @@
    "fair_odds": 100,
    "ev": -0.0466,
    "n_books": 6,
-   "id": 56,
+   "id": 40,
    "suspect": false
   },
   {
@@ -1066,7 +778,7 @@
    "fair_odds": -108,
    "ev": -0.0466,
    "n_books": 3,
-   "id": 57,
+   "id": 41,
    "suspect": false
   },
   {
@@ -1084,25 +796,7 @@
    "fair_odds": -104,
    "ev": -0.0467,
    "n_books": 3,
-   "id": 58,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Josh Jacobs",
-   "prop": "rush yds",
-   "side": "Over",
-   "line": 55.5,
-   "book": "draftkings",
-   "price": -111,
-   "fair_p": 0.5015,
-   "fair_odds": -101,
-   "ev": -0.0468,
-   "n_books": 4,
-   "id": 59,
+   "id": 42,
    "suspect": false
   },
   {
@@ -1120,7 +814,7 @@
    "fair_odds": -102,
    "ev": -0.0475,
    "n_books": 4,
-   "id": 60,
+   "id": 43,
    "suspect": false
   },
   {
@@ -1138,7 +832,7 @@
    "fair_odds": 100,
    "ev": -0.0476,
    "n_books": 5,
-   "id": 61,
+   "id": 44,
    "suspect": false
   },
   {
@@ -1156,25 +850,7 @@
    "fair_odds": 104,
    "ev": -0.0482,
    "n_books": 3,
-   "id": 62,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Caleb Williams",
-   "prop": "rush yds",
-   "side": "Under",
-   "line": 21.5,
-   "book": "fanduel",
-   "price": -113,
-   "fair_p": 0.5049,
-   "fair_odds": -102,
-   "ev": -0.0483,
-   "n_books": 5,
-   "id": 63,
+   "id": 45,
    "suspect": false
   },
   {
@@ -1192,7 +868,7 @@
    "fair_odds": -100,
    "ev": -0.0484,
    "n_books": 6,
-   "id": 64,
+   "id": 46,
    "suspect": false
   },
   {
@@ -1210,43 +886,7 @@
    "fair_odds": 101,
    "ev": -0.0485,
    "n_books": 4,
-   "id": 65,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "D'Andre Swift",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 16.5,
-   "book": "betmgm",
-   "price": -110,
-   "fair_p": 0.4982,
-   "fair_odds": 101,
-   "ev": -0.0488,
-   "n_books": 6,
-   "id": 66,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Luther Burden III",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 54.5,
-   "book": "draftkings",
-   "price": -111,
-   "fair_p": 0.5,
-   "fair_odds": -100,
-   "ev": -0.0495,
-   "n_books": 4,
-   "id": 67,
+   "id": 47,
    "suspect": false
   },
   {
@@ -1264,7 +904,7 @@
    "fair_odds": -100,
    "ev": -0.0495,
    "n_books": 4,
-   "id": 68,
+   "id": 48,
    "suspect": false
   },
   {
@@ -1282,7 +922,7 @@
    "fair_odds": -100,
    "ev": -0.0495,
    "n_books": 3,
-   "id": 69,
+   "id": 49,
    "suspect": false
   },
   {
@@ -1300,25 +940,7 @@
    "fair_odds": -100,
    "ev": -0.0495,
    "n_books": 4,
-   "id": 70,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Caleb Williams",
-   "prop": "pass yds",
-   "side": "Under",
-   "line": 236.5,
-   "book": "draftkings",
-   "price": -112,
-   "fair_p": 0.5018,
-   "fair_odds": -101,
-   "ev": -0.0501,
-   "n_books": 5,
-   "id": 71,
+   "id": 50,
    "suspect": false
   },
   {
@@ -1336,7 +958,7 @@
    "fair_odds": -103,
    "ev": -0.0502,
    "n_books": 4,
-   "id": 72,
+   "id": 51,
    "suspect": false
   },
   {
@@ -1354,115 +976,7 @@
    "fair_odds": 105,
    "ev": -0.0502,
    "n_books": 3,
-   "id": 73,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Mark Redman",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 0.5,
-   "book": "draftkings",
-   "price": -108,
-   "fair_p": 0.4925,
-   "fair_odds": 103,
-   "ev": -0.0514,
-   "n_books": 4,
-   "id": 74,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Jonnu Smith",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 15.5,
-   "book": "draftkings",
-   "price": -112,
-   "fair_p": 0.5011,
-   "fair_odds": -100,
-   "ev": -0.0515,
-   "n_books": 4,
-   "id": 75,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Jordan Love",
-   "prop": "rush yds",
-   "side": "Over",
-   "line": 4.5,
-   "book": "fanduel",
-   "price": -128,
-   "fair_p": 0.5324,
-   "fair_odds": -114,
-   "ev": -0.0517,
-   "n_books": 3,
-   "id": 76,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Rome Odunze",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 58.5,
-   "book": "draftkings",
-   "price": -111,
-   "fair_p": 0.4985,
-   "fair_odds": 101,
-   "ev": -0.0523,
-   "n_books": 4,
-   "id": 77,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Christian Watson",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 73.5,
-   "book": "draftkings",
-   "price": -114,
-   "fair_p": 0.5046,
-   "fair_odds": -102,
-   "ev": -0.0527,
-   "n_books": 4,
-   "id": 78,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "D'Andre Swift",
-   "prop": "rush yds",
-   "side": "Over",
-   "line": 48.5,
-   "book": "draftkings",
-   "price": -114,
-   "fair_p": 0.5047,
-   "fair_odds": -102,
-   "ev": -0.0527,
-   "n_books": 4,
-   "id": 79,
+   "id": 52,
    "suspect": false
   },
   {
@@ -1480,7 +994,7 @@
    "fair_odds": 101,
    "ev": -0.0534,
    "n_books": 3,
-   "id": 80,
+   "id": 53,
    "suspect": false
   },
   {
@@ -1498,7 +1012,7 @@
    "fair_odds": 101,
    "ev": -0.0534,
    "n_books": 3,
-   "id": 81,
+   "id": 54,
    "suspect": false
   },
   {
@@ -1516,7 +1030,7 @@
    "fair_odds": -100,
    "ev": -0.0536,
    "n_books": 4,
-   "id": 82,
+   "id": 55,
    "suspect": false
   },
   {
@@ -1534,25 +1048,7 @@
    "fair_odds": -101,
    "ev": -0.0544,
    "n_books": 3,
-   "id": 83,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Savion Williams",
-   "prop": "rec yds",
-   "side": "Under",
-   "line": 34.5,
-   "book": "espnbet",
-   "price": -115,
-   "fair_p": 0.5057,
-   "fair_odds": -102,
-   "ev": -0.0546,
-   "n_books": 4,
-   "id": 84,
+   "id": 56,
    "suspect": false
   },
   {
@@ -1570,7 +1066,7 @@
    "fair_odds": -100,
    "ev": -0.0561,
    "n_books": 5,
-   "id": 85,
+   "id": 57,
    "suspect": false
   },
   {
@@ -1588,25 +1084,7 @@
    "fair_odds": -100,
    "ev": -0.0563,
    "n_books": 4,
-   "id": 86,
-   "suspect": false
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-   "commence": "2026-12-25T18:00:00Z",
-   "player": "Rome Odunze",
-   "prop": "rec yds",
-   "side": "Over",
-   "line": 56.5,
-   "book": "fanduel",
-   "price": -113,
-   "fair_p": 0.5,
-   "fair_odds": -100,
-   "ev": -0.0575,
-   "n_books": 3,
-   "id": 87,
+   "id": 58,
    "suspect": false
   },
   {
@@ -1624,7 +1102,7 @@
    "fair_odds": -100,
    "ev": -0.0575,
    "n_books": 3,
-   "id": 88,
+   "id": 59,
    "suspect": false
   },
   {
@@ -1642,7 +1120,7 @@
    "fair_odds": -100,
    "ev": -0.0575,
    "n_books": 3,
-   "id": 89,
+   "id": 60,
    "suspect": false
   },
   {
@@ -1660,11 +1138,11 @@
    "fair_odds": -100,
    "ev": -0.0575,
    "n_books": 5,
-   "id": 90,
+   "id": 61,
    "suspect": false
   }
  ],
- "n_legs": 91,
+ "n_legs": 62,
  "n_good": 1,
  "parlays": {
   "2": [],
