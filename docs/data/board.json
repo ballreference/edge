@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T18:11:59Z",
+ "generated": "2026-12-26T21:58:18Z",
  "credits": {
-  "remaining": 114,
-  "used": 386
+  "remaining": 108,
+  "used": 392
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,8 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-24 13:52 nfl: routine pull, 32 games, 0 new flag(s), 156 credits left",
-  "12-24 13:52 nfl: props for 1 game(s), 3 credits (111/180 this month)",
   "12-24 18:32 nfl: close pull, 32 games, 0 new flag(s), 150 credits left",
   "12-24 18:32 nba: routine pull, 5 games, 0 new flag(s), 147 credits left",
   "12-25 09:00 nba: close pull, 5 games, 0 new flag(s), 144 credits left",
@@ -38,7 +36,9 @@
   "12-25 19:10 nfl: close pull, 26 games, 0 new flag(s), 126 credits left",
   "12-26 13:11 nba: close pull, 8 games, 0 new flag(s), 123 credits left",
   "12-26 13:11 nhl: routine pull, 18 games, 0 new flag(s), 120 credits left",
-  "12-26 13:11 nfl: props for 2 game(s), 6 credits (126/180 this month)"
+  "12-26 13:11 nfl: props for 2 game(s), 6 credits (126/180 this month)",
+  "12-26 16:58 nfl: routine pull, 26 games, 1 new flag(s), 111 credits left",
+  "12-26 16:58 nhl: close pull, 18 games, 0 new flag(s), 108 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,53 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-26T00:10:06Z",
-   "games": 24,
-   "flags": [],
+   "last_pull": "2026-12-26T21:58:18Z",
+   "games": 25,
+   "flags": [
+    {
+     "market": "totals",
+     "side": "Over",
+     "point": 44.5,
+     "book": "espnbet",
+     "price": 100,
+     "fair_p": 0.5153,
+     "fair_odds": -106,
+     "ev": 0.0306,
+     "n_books": 3,
+     "sharps": [
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "betrivers",
+       -110
+      ],
+      [
+       "fanduel",
+       -115
+      ],
+      [
+       "pinnacle",
+       -117
+      ]
+     ],
+     "home": "New Orleans Saints",
+     "away": "Arizona Cardinals",
+     "commence": "2026-12-27T18:00:00Z",
+     "logged": {
+      "price": 100,
+      "book": "espnbet",
+      "point": 44.5,
+      "at": "2026-12-26T21:58:18Z"
+     }
+    }
+   ],
    "watch": []
   },
   "nba": {
    "label": "NBA",
    "last_pull": "2026-12-26T18:11:58Z",
-   "games": 7,
+   "games": 6,
    "flags": [],
    "watch": []
   },
@@ -80,7 +118,7 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-26T18:11:59Z",
+   "last_pull": "2026-12-26T21:58:18Z",
    "games": 18,
    "flags": [],
    "watch": []

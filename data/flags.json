@@ -830,6 +830,45 @@
    "result": "W",
    "units": 2.9,
    "final": "New York Knicks 105 @ Washington Wizards 108"
+  },
+  {
+   "market": "totals",
+   "side": "Over",
+   "point": 44.5,
+   "book": "espnbet",
+   "price": 100,
+   "fair_p": 0.5153,
+   "fair_odds": -106,
+   "ev": 0.0306,
+   "n_books": 3,
+   "sharps": [
+    "pinnacle"
+   ],
+   "others": [
+    [
+     "betrivers",
+     -110
+    ],
+    [
+     "fanduel",
+     -115
+    ],
+    [
+     "pinnacle",
+     -117
+    ]
+   ],
+   "id": "8fd00347b6d77ce384d83cba814430d7|totals|Over",
+   "sport": "nfl",
+   "event_id": "8fd00347b6d77ce384d83cba814430d7",
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
+   "commence": "2026-12-27T18:00:00Z",
+   "flagged_at": "2026-12-26T21:58:18Z",
+   "last_seen": "2026-12-26T21:58:18Z",
+   "last_ev": 0.0306,
+   "peak_ev": 0.0306,
+   "status": "open"
   }
  ]
 }

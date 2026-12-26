@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:11:59Z",
+ "generated": "2026-12-26T21:58:18Z",
  "overall": {
   "n": 14,
   "w": 8,
@@ -146,7 +146,49 @@
    "avg_clv": -0.2877
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "8fd00347b6d77ce384d83cba814430d7|totals|Over",
+   "sport": "nfl",
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
+   "commence": "2026-12-27T18:00:00Z",
+   "market": "totals",
+   "side": "Over",
+   "point": 44.5,
+   "book": "espnbet",
+   "price": 100,
+   "fair_p": 0.5153,
+   "fair_odds": -106,
+   "ev": 0.0306,
+   "n_books": 3,
+   "sharps": [
+    "pinnacle"
+   ],
+   "flagged_at": "2026-12-26T21:58:18Z",
+   "last_ev": 0.0306,
+   "status": "open",
+   "result": null,
+   "units": null,
+   "final": null,
+   "close": null,
+   "others": [
+    [
+     "betrivers",
+     -110
+    ],
+    [
+     "fanduel",
+     -115
+    ],
+    [
+     "pinnacle",
+     -117
+    ]
+   ],
+   "book_name": "theScore Bet"
+  }
+ ],
  "recent": [
   {
    "id": "29211b6e78461220a2833184233f70e5|h2h|Jacksonville Jaguars",
