@@ -865,8 +865,8 @@
    "away": "Arizona Cardinals",
    "commence": "2026-12-27T18:00:00Z",
    "flagged_at": "2026-12-26T21:58:18Z",
-   "last_seen": "2026-12-26T21:58:18Z",
-   "last_ev": 0.0306,
+   "last_seen": "2026-12-27T16:18:32Z",
+   "last_ev": -0.0462,
    "peak_ev": 0.0306,
    "status": "open"
   }
