@@ -1,24 +1,24 @@
 {
- "credits_remaining": 81,
- "credits_used": 419,
+ "credits_remaining": 72,
+ "credits_used": 428,
  "last_pull": {
-  "nfl": "2026-12-27T16:18:32Z",
+  "nfl": "2026-12-27T20:43:39Z",
   "mlb": "2026-10-28T23:16:39Z",
-  "nhl": "2026-12-26T21:58:18Z",
-  "nba": "2026-12-27T16:18:33Z"
+  "nhl": "2026-12-27T20:43:40Z",
+  "nba": "2026-12-27T20:43:39Z"
  },
  "close_pulls": {
   "mlb": {
    "2026-10-28": 1
   },
   "nfl": {
-   "2026-12-27": 1
+   "2026-12-27": 2
   },
   "nhl": {
-   "2026-12-26": 1
+   "2026-12-27": 1
   },
   "nba": {
-   "2026-12-26": 1
+   "2026-12-27": 1
   }
  },
  "last_scores": {
@@ -27,10 +27,6 @@
   "nba": "2026-12-19T08:00:00Z"
  },
  "log": [
-  "12-16 16:48 nfl: routine pull, 32 games, 1 new flag(s), 285 credits left",
-  "12-16 16:48 nba: close pull, 13 games, 0 new flag(s), 282 credits left",
-  "12-16 16:48 nhl: close pull, 12 games, 0 new flag(s), 279 credits left",
-  "12-17 11:39 nfl: props for 1 game(s), 3 credits (81/180 this month)",
   "12-17 16:17 nfl: routine pull, 32 games, 0 new flag(s), 273 credits left",
   "12-17 16:17 nba: close pull, 7 games, 0 new flag(s), 270 credits left",
   "12-17 16:17 nhl: close pull, 16 games, 0 new flag(s), 267 credits left",
@@ -86,7 +82,11 @@
   "12-27 11:18 nfl: close pull, 26 games, 0 new flag(s), 105 credits left",
   "12-27 11:18 nba: routine pull, 12 games, 0 new flag(s), 102 credits left",
   "12-27 11:18 nfl: props stopped at 7 games to protect credits",
-  "12-27 11:18 nfl: props for 7 game(s), 21 credits (147/180 this month)"
+  "12-27 11:18 nfl: props for 7 game(s), 21 credits (147/180 this month)",
+  "12-27 15:43 nfl: close pull, 10 games, 0 new flag(s), 78 credits left",
+  "12-27 15:43 nfl: 1 closing line(s) recorded, 0 graded",
+  "12-27 15:43 nba: close pull, 12 games, 0 new flag(s), 75 credits left",
+  "12-27 15:43 nhl: close pull, 14 games, 0 new flag(s), 72 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -104,7 +104,7 @@
    "betrivers": 16
   }
  },
- "last_run": "2026-12-27T16:18:34Z",
+ "last_run": "2026-12-27T20:43:40Z",
  "last_errors": [],
  "props_month": {
   "month": "2026-12",
