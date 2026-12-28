@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-27T20:43:40Z",
+ "generated": "2026-12-28T01:16:51Z",
  "overall": {
-  "n": 14,
-  "w": 8,
+  "n": 15,
+  "w": 9,
   "l": 6,
   "p": 0,
-  "win_pct": 0.5714,
-  "expected_pct": 0.4823,
-  "units": 3.6,
-  "roi": 0.2571,
-  "avg_ev": 0.0434,
-  "clv_n": 12,
-  "beat_close_pct": 0.4167,
-  "avg_clv": -0.0446
+  "win_pct": 0.6,
+  "expected_pct": 0.4845,
+  "units": 4.6,
+  "roi": 0.3067,
+  "avg_ev": 0.0426,
+  "clv_n": 13,
+  "beat_close_pct": 0.3846,
+  "avg_clv": -0.0426
  },
  "by_sport": {
   "NFL": {
-   "n": 7,
-   "w": 4,
+   "n": 8,
+   "w": 5,
    "l": 3,
    "p": 0,
-   "win_pct": 0.5714,
-   "expected_pct": 0.4554,
-   "units": 1.63,
-   "roi": 0.2329,
-   "avg_ev": 0.0506,
-   "clv_n": 7,
-   "beat_close_pct": 0.7143,
-   "avg_clv": -0.0058
+   "win_pct": 0.625,
+   "expected_pct": 0.4628,
+   "units": 2.63,
+   "roi": 0.3287,
+   "avg_ev": 0.0481,
+   "clv_n": 8,
+   "beat_close_pct": 0.625,
+   "avg_clv": -0.0086
   },
   "NBA": {
    "n": 2,
@@ -74,18 +74,18 @@
    "avg_clv": -0.0083
   },
   "totals": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "l": 0,
    "p": 0,
    "win_pct": 1.0,
-   "expected_pct": 0.5133,
-   "units": 1.0,
+   "expected_pct": 0.5143,
+   "units": 2.0,
    "roi": 1.0,
-   "avg_ev": 0.0265,
-   "clv_n": 1,
+   "avg_ev": 0.0285,
+   "clv_n": 2,
    "beat_close_pct": 0.0,
-   "avg_clv": -0.0039
+   "avg_clv": -0.0133
   },
   "h2h": {
    "n": 8,
@@ -104,18 +104,18 @@
  },
  "by_ev": {
   "2.5\u20134%": {
-   "n": 9,
-   "w": 4,
+   "n": 10,
+   "w": 5,
    "l": 5,
    "p": 0,
-   "win_pct": 0.4444,
-   "expected_pct": 0.5423,
-   "units": -2.06,
-   "roi": -0.2289,
-   "avg_ev": 0.0311,
-   "clv_n": 8,
-   "beat_close_pct": 0.25,
-   "avg_clv": -0.0466
+   "win_pct": 0.5,
+   "expected_pct": 0.5396,
+   "units": -1.06,
+   "roi": -0.106,
+   "avg_ev": 0.031,
+   "clv_n": 9,
+   "beat_close_pct": 0.2222,
+   "avg_clv": -0.0432
   },
   "4\u20136%": {
    "n": 3,
@@ -146,7 +146,8 @@
    "avg_clv": -0.2877
   }
  },
- "pending": [
+ "pending": [],
+ "recent": [
   {
    "id": "8fd00347b6d77ce384d83cba814430d7|totals|Over",
    "sport": "nfl",
@@ -167,10 +168,10 @@
    ],
    "flagged_at": "2026-12-26T21:58:18Z",
    "last_ev": -0.0462,
-   "status": "closed",
-   "result": null,
-   "units": null,
-   "final": null,
+   "status": "graded",
+   "result": "W",
+   "units": 1.0,
+   "final": "Arizona Cardinals 16 @ New Orleans Saints 41",
    "close": {
     "pulled_at": "2026-12-27T16:18:32Z",
     "mins_before": 101,
@@ -196,9 +197,7 @@
     ]
    ],
    "book_name": "theScore Bet"
-  }
- ],
- "recent": [
+  },
   {
    "id": "29211b6e78461220a2833184233f70e5|h2h|Jacksonville Jaguars",
    "sport": "nfl",

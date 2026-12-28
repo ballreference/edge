@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T20:43:40Z",
+ "generated": "2026-12-28T01:16:51Z",
  "credits": {
-  "remaining": 72,
-  "used": 428
+  "remaining": 67,
+  "used": 433
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,8 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-26 13:11 nhl: routine pull, 18 games, 0 new flag(s), 120 credits left",
-  "12-26 13:11 nfl: props for 2 game(s), 6 credits (126/180 this month)",
   "12-26 16:58 nfl: routine pull, 26 games, 1 new flag(s), 111 credits left",
   "12-26 16:58 nhl: close pull, 18 games, 0 new flag(s), 108 credits left",
   "12-27 11:18 nfl: close pull, 26 games, 0 new flag(s), 105 credits left",
@@ -38,7 +36,9 @@
   "12-27 15:43 nfl: close pull, 10 games, 0 new flag(s), 78 credits left",
   "12-27 15:43 nfl: 1 closing line(s) recorded, 0 graded",
   "12-27 15:43 nba: close pull, 12 games, 0 new flag(s), 75 credits left",
-  "12-27 15:43 nhl: close pull, 14 games, 0 new flag(s), 72 credits left"
+  "12-27 15:43 nhl: close pull, 14 games, 0 new flag(s), 72 credits left",
+  "12-27 20:16 nfl: close pull, 18 games, 0 new flag(s), 69 credits left",
+  "12-27 20:16 nfl: 0 closing line(s) recorded, 1 graded"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,53 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-27T20:43:39Z",
-   "games": 4,
+   "last_pull": "2026-12-28T01:16:51Z",
+   "games": 18,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "h2h",
+     "side": "Los Angeles Rams",
+     "point": null,
+     "book": "draftkings",
+     "price": -181,
+     "fair_p": 0.6528,
+     "fair_odds": -188,
+     "ev": 0.0135,
+     "n_books": 5,
+     "sharps": [],
+     "others": [
+      [
+       "betrivers",
+       -200
+      ],
+      [
+       "betmgm",
+       -200
+      ],
+      [
+       "hardrockbet",
+       -200
+      ],
+      [
+       "fanduel",
+       -210
+      ],
+      [
+       "espnbet",
+       -210
+      ]
+     ],
+     "home": "Tampa Bay Buccaneers",
+     "away": "Los Angeles Rams",
+     "commence": "2027-01-03T18:00:00Z"
+    }
+   ]
   },
   "nba": {
    "label": "NBA",
    "last_pull": "2026-12-27T20:43:39Z",
-   "games": 11,
+   "games": 3,
    "flags": [],
    "watch": []
   },
@@ -81,7 +119,7 @@
   "nhl": {
    "label": "NHL",
    "last_pull": "2026-12-27T20:43:40Z",
-   "games": 13,
+   "games": 7,
    "flags": [],
    "watch": []
   }
