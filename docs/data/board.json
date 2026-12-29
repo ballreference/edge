@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T19:10:38Z",
+ "generated": "2026-12-29T02:28:32Z",
  "credits": {
-  "remaining": 61,
-  "used": 439
+  "remaining": 52,
+  "used": 448
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-27 11:18 nfl: props stopped at 7 games to protect credits",
-  "12-27 11:18 nfl: props for 7 game(s), 21 credits (147/180 this month)",
-  "12-27 15:43 nfl: close pull, 10 games, 0 new flag(s), 78 credits left",
   "12-27 15:43 nfl: 1 closing line(s) recorded, 0 graded",
   "12-27 15:43 nba: close pull, 12 games, 0 new flag(s), 75 credits left",
   "12-27 15:43 nhl: close pull, 14 games, 0 new flag(s), 72 credits left",
@@ -38,7 +35,10 @@
   "12-28 14:10 nba: routine pull, 4 games, 0 new flag(s), 64 credits left",
   "12-28 14:10 nhl: routine pull, 18 games, 0 new flag(s), 61 credits left",
   "12-28 14:10 nfl: props stopped at 0 games to protect credits",
-  "12-28 14:10 nfl: props for 0 game(s), 0 credits (147/180 this month)"
+  "12-28 14:10 nfl: props for 0 game(s), 0 credits (147/180 this month)",
+  "12-28 21:28 nfl: routine pull, 15 games, 0 new flag(s), 58 credits left",
+  "12-28 21:28 nba: close pull, 12 games, 0 new flag(s), 55 credits left",
+  "12-28 21:28 nhl: close pull, 17 games, 0 new flag(s), 52 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,53 +59,15 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-28T01:16:51Z",
-   "games": 17,
+   "last_pull": "2026-12-29T02:28:32Z",
+   "games": 14,
    "flags": [],
-   "watch": [
-    {
-     "market": "h2h",
-     "side": "Los Angeles Rams",
-     "point": null,
-     "book": "draftkings",
-     "price": -181,
-     "fair_p": 0.6528,
-     "fair_odds": -188,
-     "ev": 0.0135,
-     "n_books": 5,
-     "sharps": [],
-     "others": [
-      [
-       "betrivers",
-       -200
-      ],
-      [
-       "betmgm",
-       -200
-      ],
-      [
-       "hardrockbet",
-       -200
-      ],
-      [
-       "fanduel",
-       -210
-      ],
-      [
-       "espnbet",
-       -210
-      ]
-     ],
-     "home": "Tampa Bay Buccaneers",
-     "away": "Los Angeles Rams",
-     "commence": "2027-01-03T18:00:00Z"
-    }
-   ]
+   "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-28T19:10:38Z",
-   "games": 4,
+   "last_pull": "2026-12-29T02:28:32Z",
+   "games": 9,
    "flags": [],
    "watch": []
   },
@@ -118,10 +80,55 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-28T19:10:38Z",
-   "games": 17,
+   "last_pull": "2026-12-29T02:28:32Z",
+   "games": 12,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "spreads",
+     "side": "Calgary Flames",
+     "point": -1.5,
+     "book": "draftkings",
+     "price": 225,
+     "fair_p": 0.3125,
+     "fair_odds": 220,
+     "ev": 0.0157,
+     "n_books": 8,
+     "sharps": [
+      "lowvig",
+      "betonlineag"
+     ],
+     "others": [
+      [
+       "betrivers",
+       210
+      ],
+      [
+       "lowvig",
+       200
+      ],
+      [
+       "betonlineag",
+       200
+      ],
+      [
+       "bovada",
+       195
+      ],
+      [
+       "fanduel",
+       194
+      ],
+      [
+       "betmgm",
+       190
+      ]
+     ],
+     "home": "Calgary Flames",
+     "away": "San Jose Sharks",
+     "commence": "2026-12-30T01:10:00Z"
+    }
+   ]
   }
  }
 }
