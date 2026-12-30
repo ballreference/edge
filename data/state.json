@@ -1,11 +1,11 @@
 {
- "credits_remaining": 52,
- "credits_used": 448,
+ "credits_remaining": 43,
+ "credits_used": 457,
  "last_pull": {
-  "nfl": "2026-12-29T02:28:32Z",
+  "nfl": "2026-12-30T00:46:48Z",
   "mlb": "2026-10-28T23:16:39Z",
-  "nhl": "2026-12-29T02:28:32Z",
-  "nba": "2026-12-29T02:28:32Z"
+  "nhl": "2026-12-30T00:46:49Z",
+  "nba": "2026-12-30T00:46:48Z"
  },
  "close_pulls": {
   "mlb": {
@@ -15,10 +15,10 @@
    "2026-12-27": 3
   },
   "nhl": {
-   "2026-12-28": 1
+   "2026-12-29": 1
   },
   "nba": {
-   "2026-12-28": 1
+   "2026-12-29": 1
   }
  },
  "last_scores": {
@@ -27,9 +27,6 @@
   "nba": "2026-12-19T08:00:00Z"
  },
  "log": [
-  "12-18 17:51 nhl: close pull, 16 games, 0 new flag(s), 243 credits left",
-  "12-18 21:16 nba: 1 closing line(s) recorded, 0 graded",
-  "12-19 03:00 nba: 0 closing line(s) recorded, 1 graded",
   "12-19 09:16 nhl: close pull, 9 games, 0 new flag(s), 238 credits left",
   "12-19 09:16 nfl: props for 2 game(s), 6 credits (93/180 this month)",
   "12-19 17:15 nfl: routine pull, 31 games, 0 new flag(s), 229 credits left",
@@ -86,7 +83,10 @@
   "12-28 14:10 nfl: props for 0 game(s), 0 credits (147/180 this month)",
   "12-28 21:28 nfl: routine pull, 15 games, 0 new flag(s), 58 credits left",
   "12-28 21:28 nba: close pull, 12 games, 0 new flag(s), 55 credits left",
-  "12-28 21:28 nhl: close pull, 17 games, 0 new flag(s), 52 credits left"
+  "12-28 21:28 nhl: close pull, 17 games, 0 new flag(s), 52 credits left",
+  "12-29 19:46 nfl: routine pull, 16 games, 0 new flag(s), 49 credits left",
+  "12-29 19:46 nba: close pull, 10 games, 0 new flag(s), 46 credits left",
+  "12-29 19:46 nhl: close pull, 16 games, 0 new flag(s), 43 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -104,7 +104,7 @@
    "betrivers": 16
   }
  },
- "last_run": "2026-12-29T18:54:40Z",
+ "last_run": "2026-12-30T00:46:49Z",
  "last_errors": [],
  "props_month": {
   "month": "2026-12",
