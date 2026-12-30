@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T16:14:44Z",
+ "generated": "2026-12-30T22:11:55Z",
  "credits": {
-  "remaining": 43,
-  "used": 457
+  "remaining": 34,
+  "used": 466
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,9 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-27 20:16 nfl: close pull, 18 games, 0 new flag(s), 69 credits left",
-  "12-27 20:16 nfl: 0 closing line(s) recorded, 1 graded",
-  "12-28 14:10 nba: routine pull, 4 games, 0 new flag(s), 64 credits left",
   "12-28 14:10 nhl: routine pull, 18 games, 0 new flag(s), 61 credits left",
   "12-28 14:10 nfl: props stopped at 0 games to protect credits",
   "12-28 14:10 nfl: props for 0 game(s), 0 credits (147/180 this month)",
@@ -38,7 +35,10 @@
   "12-28 21:28 nhl: close pull, 17 games, 0 new flag(s), 52 credits left",
   "12-29 19:46 nfl: routine pull, 16 games, 0 new flag(s), 49 credits left",
   "12-29 19:46 nba: close pull, 10 games, 0 new flag(s), 46 credits left",
-  "12-29 19:46 nhl: close pull, 16 games, 0 new flag(s), 43 credits left"
+  "12-29 19:46 nhl: close pull, 16 games, 0 new flag(s), 43 credits left",
+  "12-30 17:11 nfl: routine pull, 16 games, 0 new flag(s), 40 credits left",
+  "12-30 17:11 nba: close pull, 6 games, 0 new flag(s), 37 credits left",
+  "12-30 17:11 nhl: close pull, 13 games, 0 new flag(s), 34 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,61 +59,15 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2026-12-30T00:46:48Z",
+   "last_pull": "2026-12-30T22:11:54Z",
    "games": 16,
    "flags": [],
-   "watch": [
-    {
-     "market": "h2h",
-     "side": "Indianapolis Colts",
-     "point": null,
-     "book": "fanduel",
-     "price": 215,
-     "fair_p": 0.3207,
-     "fair_odds": 212,
-     "ev": 0.0101,
-     "n_books": 9,
-     "sharps": [
-      "lowvig",
-      "betonlineag",
-      "pinnacle"
-     ],
-     "others": [
-      [
-       "betrivers",
-       195
-      ],
-      [
-       "betmgm",
-       195
-      ],
-      [
-       "draftkings",
-       192
-      ],
-      [
-       "pinnacle",
-       191
-      ],
-      [
-       "hardrockbet",
-       190
-      ],
-      [
-       "espnbet",
-       190
-      ]
-     ],
-     "home": "Cleveland Browns",
-     "away": "Indianapolis Colts",
-     "commence": "2027-01-03T18:00:00Z"
-    }
-   ]
+   "watch": []
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2026-12-30T00:46:48Z",
-   "games": 1,
+   "last_pull": "2026-12-30T22:11:54Z",
+   "games": 6,
    "flags": [],
    "watch": []
   },
@@ -126,8 +80,8 @@
   },
   "nhl": {
    "label": "NHL",
-   "last_pull": "2026-12-30T00:46:49Z",
-   "games": 5,
+   "last_pull": "2026-12-30T22:11:55Z",
+   "games": 12,
    "flags": [],
    "watch": []
   }
