@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T17:32:39Z",
+ "generated": "2027-01-01T23:48:39Z",
  "credits": {
-  "remaining": 485,
-  "used": 15
+  "remaining": 479,
+  "used": 21
  },
  "min_ev": 0.025,
  "book_names": {
@@ -27,8 +27,6 @@
  ],
  "errors": [],
  "log": [
-  "12-30 17:11 nfl: routine pull, 16 games, 0 new flag(s), 40 credits left",
-  "12-30 17:11 nba: close pull, 6 games, 0 new flag(s), 37 credits left",
   "12-30 17:11 nhl: close pull, 13 games, 0 new flag(s), 34 credits left",
   "12-31 13:51 nfl: routine pull, 16 games, 0 new flag(s), 31 credits left",
   "12-31 13:51 nba: close pull, 9 games, 0 new flag(s), 28 credits left",
@@ -38,7 +36,9 @@
   "12-31 19:46 nfl: close pull, 16 games, 0 new flag(s), 497 credits left",
   "01-01 12:32 nba: routine pull, 6 games, 0 new flag(s), 494 credits left",
   "01-01 12:32 nhl: close pull, 19 games, 0 new flag(s), 491 credits left",
-  "01-01 12:32 nba: props for 3 game(s), 6 credits (6/180 this month)"
+  "01-01 12:32 nba: props for 3 game(s), 6 credits (6/180 this month)",
+  "01-01 18:48 nfl: routine pull, 15 games, 0 new flag(s), 482 credits left",
+  "01-01 18:48 nba: close pull, 8 games, 0 new flag(s), 479 credits left"
  ],
  "check": {
   "at": "2026-09-29T15:35:17Z",
@@ -59,15 +59,61 @@
  "sports": {
   "nfl": {
    "label": "NFL",
-   "last_pull": "2027-01-01T00:46:11Z",
+   "last_pull": "2027-01-01T23:48:38Z",
    "games": 15,
    "flags": [],
-   "watch": []
+   "watch": [
+    {
+     "market": "h2h",
+     "side": "Chicago Bears",
+     "point": null,
+     "book": "draftkings",
+     "price": -222,
+     "fair_p": 0.6996,
+     "fair_odds": -233,
+     "ev": 0.0148,
+     "n_books": 9,
+     "sharps": [
+      "lowvig",
+      "betonlineag",
+      "pinnacle"
+     ],
+     "others": [
+      [
+       "betmgm",
+       -235
+      ],
+      [
+       "pinnacle",
+       -247
+      ],
+      [
+       "lowvig",
+       -250
+      ],
+      [
+       "betonlineag",
+       -250
+      ],
+      [
+       "bovada",
+       -250
+      ],
+      [
+       "fanduel",
+       -260
+      ]
+     ],
+     "home": "Chicago Bears",
+     "away": "Detroit Lions",
+     "commence": "2027-01-03T21:26:00Z"
+    }
+   ]
   },
   "nba": {
    "label": "NBA",
-   "last_pull": "2027-01-01T17:32:38Z",
-   "games": 6,
+   "last_pull": "2027-01-01T23:48:38Z",
+   "games": 7,
    "flags": [],
    "watch": []
   },
@@ -81,7 +127,7 @@
   "nhl": {
    "label": "NHL",
    "last_pull": "2027-01-01T17:32:38Z",
-   "games": 19,
+   "games": 14,
    "flags": [],
    "watch": []
   }
